@@ -1,6 +1,6 @@
 # Project 5 — Group 4 GRC virtual lab
 
-**Team project.** James Ackah-Blay contributed as a member of Group 4. The report is written as "we". It does not name individual authors or divide sections by person, so this page does not assign findings to him alone and does not list classmates.
+**Team project.** This is Group 4, Project 5. It is not YesYouCan Project 4 (Exchange Server 2019 and Cisco ASA 5516-X, individual). James Ackah-Blay contributed as a member of Group 4. The report is written as "we". It does not name individual authors or divide sections by person, so this page does not assign findings to him alone and does not list classmates.
 
 File date: 30 October 2026, the Friday of Week 4 (security management, risk and governance, 26–30 October 2026). The report does not name the training provider. It is filed here because the subject matches that week.
 

@@ -1,6 +1,8 @@
 # Project 4 — IT system risk assessment (individual)
 
-Yes You Can Cyber Secure course project, prepared by James Ackah-Blay. Assessment date 2 November 2026. Next review stated as February 2027. 58 pages. The course runs February–December 2026 and is in progress. This project is one submitted assignment, not a completed certification.
+This is YesYouCan Project 4. It is one person's assessment of two systems: Microsoft Exchange Server 2019 and a Cisco ASA 5516-X. It is not the Group 4 Windows 11 CIS register, and it is not the Group 4 GRC lab (Project 5).
+
+The cover says the assessment date is November 2026 and the next review is February 2027. The body cites public sources accessed on 2 November 2026. Both dates are in the PDF. 58 pages. The course runs February–December 2026 and is in progress. This project is one submitted assignment, not a completed certification.
 
 Full document: [project-4-exchange-and-cisco-asa-risk-assessment.pdf](project-4-exchange-and-cisco-asa-risk-assessment.pdf)
 

@@ -1,5 +1,7 @@
 # Artificial Intelligence Use, Governance and Security Policy
 
+A copy of this PDF was supplied under a file name beginning "Group 4". The document text does not say Group 4, and it does not name James. It is filed as coursework he prepared. If classmates co-authored it, that should be added here. Until then this page does not call it group work and does not call it a sole-authored approved policy.
+
 Policy document prepared by James Ackah-Blay as coursework. Version 1.0, 37 pages, classification Internal, status Submission-Ready. Effective date 10 October 2026. Next review date 10 October 2027. Review frequency at least annually.
 
 The document's own control table lists the owner as Compliance / Information Security and the change-history author as Compliance / InfoSec. It does not put his name on the cover. It is filed under Week 11 because that week is AI and cybersecurity automation, including AI for governance and compliance (14–18 December 2026). He wrote the policy in October, before that class. The week's automation exercises are not started.
