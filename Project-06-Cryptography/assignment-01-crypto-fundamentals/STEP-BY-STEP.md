@@ -6,14 +6,14 @@ title: "Lab 07b — Cryptography assignment"
 # Lab 07b — Cryptography assignment
 
 **Course:** Maxim Nyansa Cybersecurity Bootcamp, Ghana  
-**Trainee:** James Ackah Blay · Aiyinasi, Ghana  
+**Trainee:** I completed this assignment in Aiyinasi, Ghana.  
 **Assignment date:** 16 November 2026  
 **Week:** 7 — Cryptography and secure communications  
 **Estimated time:** 4 hours  
 **Difficulty:** Intermediate. Classical cipher, then real attack names, then one local ECB exercise.
 
 ::: tutor
-**Tutor note.** Do the brute force and the ECB demo yourself. The worked write-up is in ANSWERS.md. Screenshot lines in this guide are empty until you capture your own terminal. Do not paste output you have not run.
+**Tutor note.** Do the brute force and the ECB demo yourself. The worked answers are in ANSWERS.md. Screenshot lines in this guide are empty until you capture your own terminal. Do not paste output you have not run.
 :::
 :::
 

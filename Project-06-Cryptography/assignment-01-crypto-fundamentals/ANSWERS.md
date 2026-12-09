@@ -1,7 +1,7 @@
 # Worked answers — Week 7 cryptography assignment
 
 **Course:** Maxim Nyansa cybersecurity bootcamp.  
-**Trainee:** James Ackah Blay.  
+**Trainee:** I completed this assignment.  
 **Date of the assignment:** 16 November 2026.
 
 These are study answers. They are not a claim that a live system was broken. Question 5 is demonstrated only against the local oracle in `ecb_byte_at_a_time.py`.
@@ -141,4 +141,4 @@ When the known prefix crosses into the next block, compare the block that actual
 
 Stop after secret-length bytes. Do not keep reading into the zero padding.
 
-The local program `ecb_byte_at_a_time.py` does this against a fictional secret and a random key that never leaves the process. A run with `--secret SECRETS` prints `recovered=b'SECRETS'` and `match=True`. Tests also recover a secret that contains a zero byte and one that ends with a zero byte, so the length calculation is doing the work the note above describes.
+The local program `ecb_byte_at_a_time.py` does this against a fictional secret and a random key that never leaves the process. A run with `--secret SECRETS` prints `recovered=b'SECRETS'` and `match=True`. Tests also recover a secret that contains a zero byte and one that ends with a zero byte, so the length calculation is doing the work described above.

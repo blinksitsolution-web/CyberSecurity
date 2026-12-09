@@ -3,7 +3,7 @@
 | | |
 | --- | --- |
 | To | The directors, SikaStack Ltd (fictional company) |
-| From | James Ackah-Blay |
+| From | The writer of this portfolio exercise |
 | Date | 9 December 2026 |
 | Subject | What to fix before telling a buyer you are ready for a security review |
 | Status | Portfolio exercise. Not an engagement letter. Not legal advice. Not an audit opinion. SikaStack Ltd is not a client. |
@@ -53,5 +53,4 @@ Send the registration status in plain words, the privacy notice, the processor l
 
 I can rehearse the checks again against a synthetic account. I cannot connect them to a real account from this portfolio, and I have not done so.
 
-James Ackah-Blay  
 GRC portfolio exercise, not a client engagement

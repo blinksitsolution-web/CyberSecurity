@@ -1,6 +1,6 @@
 # Compliance checks
 
-Portfolio project 10. Original course label: none. This is individual portfolio code prepared after the coursework, not a numbered Maxim Nyansa or YesYouCan assignment.
+Portfolio project 10. Original course label: none. This is individual portfolio code I prepared after the coursework, not a numbered Maxim Nyansa or YesYouCan assignment.
 
 ## Overview
 
@@ -27,11 +27,11 @@ pytest
 
 The output path has to resolve to a file inside the current directory. A path that leaves that directory, including through `..` or a symlink, is refused.
 
-`--profile illustration` builds a synthetic account arranged so the checks pass. Moto cannot turn on root MFA, so that field is overlaid. The overlay is in `scope.account_summary_overlay` and on the two root observations, and the evidence says so.
+`--profile illustration` builds a synthetic account arranged so the checks pass. Moto cannot turn on root MFA, so I overlay that field. The overlay is in `scope.account_summary_overlay` and on the two root observations, and I say so in the evidence.
 
 `--profile gaps` builds the misconfigurations assumed for [SikaStack Ltd](../Project-11-Audit-Readiness/). The committed rehearsal is [examples/sikastack-scenario-evidence.json](examples/sikastack-scenario-evidence.json). Fourteen checks fail. The root-access-key check passes only because the simulator reports no root keys.
 
-`bundle_sha256` is the SHA-256 of the canonical JSON of the document with that field removed. Each check has `observation_sha256` over its observation only. Canonical JSON sorts keys and uses compact separators. `compliance_checks.evidence.verify_bundle` recomputes both.
+`bundle_sha256` is the SHA-256 of the canonical JSON of the bundle with that field removed. Each check has `observation_sha256` over its observation only. Canonical JSON sorts keys and uses compact separators. `compliance_checks.evidence.verify_bundle` recomputes both.
 
 An API error such as access denied is recorded as `error`, not as a control failure.
 
@@ -60,6 +60,14 @@ The pass rules in the package:
 The password-policy numbers are this module’s baseline. Draft policy YYC-ACP-001 proposes 12 characters for a different system, and that proposal is not approved. The two numbers are not the same control.
 
 The SikaStack rehearsal records 14 failures and 1 pass. That count belongs to the simulator. It is not a measure of a customer.
+
+## Challenges and Limitations
+
+Moto cannot set root MFA, so a passing illustration is not a clean API result for that one field. I overlay it and I label the overlay. The command also refuses to read ambient AWS credentials, which means I cannot accidentally point this portfolio at a real account. A pass here is still not a customer result.
+
+## Lessons Learned
+
+This exercise helped me separate a pass rule from a result. Fourteen failures in the gap profile are useful only because I can point at the simulator account and the hash. They are not a finding about SikaStack Ltd.
 
 ## Recommendations
 

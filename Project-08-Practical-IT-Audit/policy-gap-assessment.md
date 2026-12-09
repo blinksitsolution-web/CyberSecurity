@@ -5,7 +5,7 @@
 | Context | YesYouCan CyberSecure Project 6, a group internship simulation. The systems in the brief are the YESYOUCAN Adverse Platform and Microsoft 365. Both are training systems. |
 | Scope | Whether draft version 0.9 of the two policies covers the topics the brief says the policies must address, and whether an auditor could yet use them as criteria. |
 | Method | Compare the draft text with the brief's required policy topics. No system was tested. No score is claimed. |
-| Role | James Ackah-Blay. These drafts are filed as his capstone policy work. The brief makes policy review a group task with a simulated management approval. That approval is not recorded here, and this note is not a group submission. |
+| Role | My draft capstone policy work. The brief makes policy review a group task with a simulated management approval. That approval is not recorded here, and this comparison is not a group submission. |
 | Outcome | The drafts cover the required topics. They are not effective, so they are not yet audit criteria. |
 
 ## What the brief asked the policies to cover
