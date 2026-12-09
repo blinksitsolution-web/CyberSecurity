@@ -1,40 +1,35 @@
 # Cryptography and secure web questions
 
-Individual answers by James Ackah-Blay. The file properties record 9 October 2026. Week 7 of the bootcamp (cryptography and secure communications) runs 16–20 November 2026, so this is earlier written coursework filed here because the questions match that week: symmetric and asymmetric encryption, hashing, certificates, and secure communication. It is not the Week 7 lab set (key-management policy, certificate exercise, and mini demo), which is still ahead.
+Portfolio project 06, written questions. Original course label: filed with Maxim Nyansa Week 7. The PDF properties record the author as James Ackah Blay and the creation date as 9 October 2026.
 
-Full document: [cryptography-and-secure-web-qa.pdf](cryptography-and-secure-web-qa.pdf) (7 pages)
+## Overview
 
-## Context
+James Ackah-Blay’s seven-page answer file covers symmetric and asymmetric encryption, checks before an online payment, the browser path for an HTTPS address, and how WhatsApp describes message encryption. Questions 1 and 3 are screenshot pages. Text extraction returned no words for those two questions, so they are not summarised here.
 
-Five questions, answered with short writing and screenshots. The question prompts themselves are not printed on the pages, so the notes below follow what the pages show.
+## Objective
 
-## Role
+Answer the set questions on encryption and on secure use of the web, with a short scenario and, where the page is an image, a screenshot.
 
-Individual. The file author is James Ackah Blay.
+## Approach
 
-## Frameworks and methods
+The readable answers use a staff IT auditor and a senior IT auditor as the two parties, then a browser request to `https://blinkscollege.com`, then a description of WhatsApp and the Signal Protocol. This is coursework explanation. It is not a test of those systems.
 
-No standard such as NIST or ISO is cited. The pages show:
+## Key Findings
 
-- MD5 checksum comparison in WinMD5Free v1.20
-- A written comparison of symmetric and asymmetric encryption, using a staff IT auditor sending a document to a senior IT auditor
-- A browser crypto toolkit screenshot with AES-256-GCM selected for password-based encryption, and a second screenshot for a public/private key pair
-- A browser certificate viewer opened on jumia.com.gh
-- A written path for loading https://blinkscollege.com
-- A written description of WhatsApp message protection using the Signal Protocol and the Double Ratchet
+- Symmetric encryption, in his answer, uses one secret to encrypt and to decrypt. In the scenario the staff auditor encrypts a document with a passphrase and sends the passphrase with the document, so someone who intercepts both can read it.
+- Asymmetric encryption uses two keys. The senior auditor keeps the private key and gives the staff auditor the public key. The staff auditor encrypts with the public key. The senior auditor decrypts with the private key.
+- Before paying online, the answer says to confirm HTTPS, check the certificate issue and expiry dates, look for a misleading domain, and confirm a secure payment system. HTTPS is described as protecting data in transit.
+- The browser sequence he wrote for `https://blinkscollege.com` is: enter the URL, resolve DNS, establish the connection, send the request, process it, receive the response, render the page, and record the activity. A GET request can include the path, browser information, cookies, and other headers.
+- The WhatsApp answer describes the Signal Protocol as four steps: a key pair generated on the device, encryption with the recipient’s public key before the message leaves the phone, servers that forward ciphertext without the private key, and decryption on the recipient’s phone. The Double Ratchet is described as changing keys after every message.
 
-## Deliverables and findings
+## Recommendations
 
-**Checksums.** Three WinMD5Free dialogs. Two report "Matched!" and one reports "NOT Matched".
+The file does not list recommendations beyond the checks in the payment answer: verify HTTPS, the certificate dates, the domain, and the payment mechanism. Those are study points, not findings from a site review.
 
-**Symmetric encryption.** His answer says the same secret key encrypts and decrypts. The screenshot shows AES-256-GCM chosen as the encryption method, a passphrase, and a downloaded encrypted file.
+## Files
 
-**Asymmetric encryption.** His answer says the recipient generates a public key and a private key, the sender encrypts with the public key, and the recipient decrypts with the private key. The page includes a key-generation screenshot.
+- [cryptography-and-secure-web-qa.pdf](cryptography-and-secure-web-qa.pdf) — the seven-page answer file. Questions 1 and 3 are images and are not described on this page.
 
-**HTTPS and certificates.** His written check for an online purchase is to confirm the address uses HTTPS, then to check that the certificate is valid, including its issue date and expiry date. He included the browser certificate viewer for jumia.com.gh, with the subject, issuer, and validity period on screen. A later paragraph traces https://blinkscollege.com as: enter URL, resolve DNS, establish a connection, send the request, process the request, receive the response, render the page, and record activity. He names GET as a common request method.
+## Skills Demonstrated
 
-**Messaging.** His WhatsApp answer describes four steps under the Signal Protocol: the device generates a key pair, the sender encrypts with the recipient's public key before the message leaves the device, the server forwards ciphertext without the private key, and the recipient decrypts locally. He then names the Double Ratchet as the mechanism that changes keys after every message.
-
-## Skills demonstrated
-
-Explaining symmetric and asymmetric encryption in plain language, checking an HTTPS certificate in the browser, comparing file hashes with WinMD5Free, and describing end-to-end messaging at the level of the Signal Protocol and the Double Ratchet. The pages do not include a key-management policy or a measured TLS configuration.
+Writing a plain explanation of shared-key and public-key encryption, of what a browser does with an HTTPS URL, and of end-to-end messaging as the Signal Protocol describes it.

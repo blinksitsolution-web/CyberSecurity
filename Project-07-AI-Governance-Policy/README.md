@@ -1,68 +1,47 @@
-# Artificial Intelligence Use, Governance and Security Policy
+# AI use, governance, and security policy
 
-Portfolio project 07. Original course label: Maxim Nyansa Week 11, AI and cybersecurity automation, 14–18 December 2026. The policy's own effective date is 10 October 2026.
+Portfolio project 07. Original course label: Maxim Nyansa Week 11, AI governance. The document’s effective date is 10 October 2026.
 
-A copy of this PDF was supplied under a file name beginning "Group 4". The document text does not say Group 4, and it does not name James. It is filed as coursework he prepared. If classmates co-authored it, that should be added here. Until then this page does not call it group work and does not call it a sole-authored approved policy.
+## Overview
 
-Policy document prepared by James Ackah-Blay as coursework. Version 1.0, 37 pages, classification Internal, status Submission-Ready. Effective date 10 October 2026. Next review date 10 October 2027. Review frequency at least annually.
+The file is a 37-page internal policy, version 1.0, status “Internal - (Submission-Ready)”, effective 10 October 2026, next review 10 October 2027. The document owner and the version-history author are Compliance / Information Security. The file properties use the same author string. James Ackah-Blay’s name does not appear in the policy text. A filename used when the file was supplied began “Group 4”. The text itself does not say Group 4 and does not divide the work, so this page does not call it a group paper and does not call it his sole-authored policy. It is filed here as the coursework copy.
 
-The document's own control table lists the owner as Compliance / Information Security and the change-history author as Compliance / InfoSec. It does not put his name on the cover. It is filed under Week 11 because that week is AI and cybersecurity automation, including AI for governance and compliance (14–18 December 2026). He wrote the policy in October, before that class. The week's automation exercises are not started.
+The approval table records signatures dated 10 October 2026 for the policy owner, information security, compliance, data protection, and executive management. Those names stay in the PDF and are not repeated here.
 
-Full document: [ai-use-governance-and-security-policy.pdf](ai-use-governance-and-security-policy.pdf)
+## Objective
 
-## Context
+Set requirements for secure, responsible, and compliant use of AI, including generative tools, by employees, contractors, and third parties who handle organisational information. The purpose section says AI can help productivity and can also create security, privacy, legal, operational, ethical, and reputational risk.
 
-An enterprise-style policy for secure, responsible, and compliant use of AI, including generative AI. The organisation is not named. Scope covers employees, management, interns, contractors, third parties, organisational systems, and AI that is built, bought, or used, including public, commercial, open-source, and internal tools, on organisational or personal devices.
+## Approach
 
-Status is Submission-Ready. This page does not describe it as an approved policy of an employer.
+The policy is a controlled document. Sections 7 to 31 cover governance, roles, approved and prohibited use, classification, personal data, prompting, human oversight, AI-generated code and content, third parties, risk assessment, security testing, logging, incidents, continuity, training, the system inventory, exceptions, enforcement, and review. Section 35 adds an oversight committee, an eight-stage lifecycle, and a likelihood-times-impact scale. Section 33 lists the frameworks the policy should be aligned with where applicable. Appendices A to G are templates and worked examples, including a risk matrix, an inventory, and an incident form.
 
-## Role
+## Key Findings
 
-Author of the submitted policy. Inside the document, ownership sits with Compliance / Information Security, and an approval table lists role holders. Those names are left in the PDF and are not repeated here.
+The policy requires, among other things:
 
-## Frameworks and methods
+- An AI Oversight Committee, chaired by an executive sponsor, meeting at least quarterly and after a serious incident.
+- Eight lifecycle stages before and after deployment: proposal and classification, security and privacy assessment, design and data approval, independent testing, authorization, controlled deployment, monitoring and periodic review, and retirement. Production use may not skip the approval gate.
+- Review at least quarterly for critical and high-risk systems, every six months for moderate, and annually for low, and sooner after an incident, a provider change, or a material model change.
+- Security testing that covers prompt injection, jailbreaks, malicious files, data exfiltration, and insecure output.
+- A risk score of likelihood times impact, each from 1 to 5. Bands are 1–4 Low, 5–9 Moderate, 10–16 High, and 17–25 Critical. The policy says the ratings in the matrix are illustrative starting estimates, not measured incident frequencies.
 
-Section 33 says the policy should be aligned, where applicable, with:
+Appendix A’s illustrative scores include unauthorized disclosure of organisational information at 3 times 4, score 12, High, and inappropriate processing of personal data at 2 times 4, score 8, Moderate. Other rows in that matrix include accuracy 9, access control 8, third party 9, intellectual property 6, compliance 8, operational 9, and reputational 8.
 
-- ISO/IEC 27001:2022 — Information Security Management Systems
-- ISO/IEC 27002:2022 — Information Security Controls
-- ISO/IEC 42001:2023 — Artificial Intelligence Management Systems
-- ISO/IEC 23894 — Artificial Intelligence Risk Management
-- NIST AI Risk Management Framework
-- NIST Cybersecurity Framework
-- Applicable data protection, cybersecurity, intellectual property, employment, and other legal requirements
+Prohibited examples in the acceptable-use appendix include putting confidential information into an unapproved AI service, entering passwords or API keys, uploading customer personal data without authorization, and using AI output for a high-impact decision without review.
 
-The scoring method in section 35.5 is likelihood 1–5 times impact 1–5. Bands: 1–4 Low, 5–9 Moderate, 10–16 High, 17–25 Critical. The policy says those ratings are illustrative starting estimates, not measured incident frequencies.
+Section 33 says the policy should be aligned, where applicable, with ISO/IEC 27001:2022, ISO/IEC 27002:2022, ISO/IEC 42001:2023, ISO/IEC 23894, the NIST AI Risk Management Framework, the NIST Cybersecurity Framework, and applicable law. That list is an alignment statement. It is not a completed control mapping.
 
-## Deliverables and findings
+The inventory template uses placeholder system names (an enterprise assistant, a code assistant, and a support bot) and placeholder review dates. It is a template, not a record of systems in use.
 
-The policy has 36 numbered sections plus operational appendices A–G:
+## Recommendations
 
-- Appendix A — AI risk assessment matrix
-- Appendix B — AI tool approval form
-- Appendix C — acceptable and prohibited use matrix
-- Appendix D — AI system inventory template
-- Appendix E — AI incident reporting template
-- Appendix F — AI exception request form
-- Appendix G — AI governance control checklist
+The document is already written as requirements rather than as findings. The actions it puts on the organisation are approval before deployment, a model record (owner, purpose, version, permitted inputs, limits, and a rollback method), human review of consequential output, quarterly oversight reporting, and an incident path that includes disclosure, unauthorized tools, and provider incidents. Nothing in the PDF shows that those requirements have been operated.
 
-Governance design he wrote down:
+## Files
 
-- An AI Oversight Committee chaired by an executive sponsor, meeting at least quarterly and after a serious incident.
-- Eight lifecycle stages before and after deployment: proposal and classification, security/privacy and impact assessment, design and data approval, independent testing, authorization, controlled deployment, monitoring and periodic review, and retirement or replacement. No production deployment bypasses the approval gate.
-- Minimum review: critical and high-risk systems at least quarterly, moderate-risk at least every six months, low-risk annually.
+- [ai-use-governance-and-security-policy.pdf](ai-use-governance-and-security-policy.pdf) — version 1.0, 37 pages, effective 10 October 2026, including the lifecycle, the scoring scale, and Appendices A to G.
 
-Appendix A is a worked matrix labelled as the assessment to complete before an AI system with more than minimal risk is introduced. Two of the illustrative rows:
+## Skills Demonstrated
 
-| Risk area | Likelihood | Impact | Score | Existing control named in the row |
-| --- | --- | --- | --- | --- |
-| Information security — unauthorised disclosure | 3 | 4 | 12 | DLP filters, prompt rules |
-| Privacy — exposure of personal data | 2 | 4 | 8 | DPA, privacy guidelines |
-
-A score of 12 sits in the policy's High band (10–16). A score of 8 sits in Moderate (5–9). The same appendix states the figures are the matrix to use; section 35.5 says the starting estimates are not measured frequencies.
-
-Security testing listed in section 35.4 includes prompt injection, jailbreaks, malicious files, data exfiltration, insecure output handling, model poisoning, model theft, excessive agency, exposed API keys, and insecure third-party plugins. The policy requires a human approval step before an AI workflow sends messages, transfers money, changes records, executes code, or accesses sensitive services.
-
-## Skills demonstrated
-
-Drafting an AI governance and security policy, mapping it to ISO/IEC 27001, 27002, 42001, and 23894 and to the NIST AI RMF and NIST Cybersecurity Framework, and writing a 5×5 AI risk matrix with owners and treatments. The scores are policy illustrations. This is not a claim of security operations, incident response, or IAM work in a live environment.
+A full AI-use policy with document control, an oversight committee, an eight-stage lifecycle, a stated risk scale with illustrative scores labelled as illustrative, and an explicit list of frameworks for later alignment.
