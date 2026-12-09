@@ -5,6 +5,7 @@ They are not customer environments.
 """
 
 import json
+import os
 from datetime import datetime, timedelta, timezone
 
 import boto3
@@ -13,6 +14,12 @@ from compliance_checks.github_checks import PROTECTED_BRANCH
 
 ACCOUNT_ID = "123456789012"
 REGION = "us-east-1"
+_PUBLIC_ACCESS_BLOCK = {
+    "BlockPublicAcls": True,
+    "IgnorePublicAcls": True,
+    "BlockPublicPolicy": True,
+    "RestrictPublicBuckets": True,
+}
 ADMIN_DOCUMENT = json.dumps(
     {
         "Version": "2012-10-17",
@@ -22,11 +29,19 @@ ADMIN_DOCUMENT = json.dumps(
 
 
 def session() -> boto3.Session:
-    return boto3.Session(
-        aws_access_key_id="testing",
-        aws_secret_access_key="testing",
-        region_name=REGION,
-    )
+    """Regional session for the moto simulator.
+
+    The process is pointed at moto's dummy credentials so the default
+    credential chain cannot pick up a real access key, session token, or
+    profile. No long-term key is passed into the client constructor.
+    """
+    os.environ["AWS_ACCESS_KEY_ID"] = "testing"
+    os.environ["AWS_SECRET_ACCESS_KEY"] = "testing"
+    os.environ["AWS_DEFAULT_REGION"] = REGION
+    os.environ.pop("AWS_SESSION_TOKEN", None)
+    os.environ.pop("AWS_SECURITY_TOKEN", None)
+    os.environ.pop("AWS_PROFILE", None)
+    return boto3.Session(region_name=REGION)
 
 
 def _password_policy(iam, *, length: int, age: int, reuse: int, symbols: bool) -> None:
@@ -69,22 +84,32 @@ def _backdate_key(user_name: str, access_key_id: str, days: int) -> None:
 def _complete_public_access_block(s3, bucket: str) -> None:
     s3.put_public_access_block(
         Bucket=bucket,
-        PublicAccessBlockConfiguration={
-            "BlockPublicAcls": True,
-            "IgnorePublicAcls": True,
-            "BlockPublicPolicy": True,
-            "RestrictPublicBuckets": True,
-        },
+        ExpectedBucketOwner=ACCOUNT_ID,
+        PublicAccessBlockConfiguration=dict(_PUBLIC_ACCESS_BLOCK),
     )
 
 
 def _encrypt_bucket(s3, bucket: str) -> None:
     s3.put_bucket_encryption(
         Bucket=bucket,
+        ExpectedBucketOwner=ACCOUNT_ID,
         ServerSideEncryptionConfiguration={
             "Rules": [{"ApplyServerSideEncryptionByDefault": {"SSEAlgorithm": "AES256"}}]
         },
     )
+
+
+def _account_public_access_block(s3control) -> None:
+    """Turn on account-level Block Public Access.
+
+    PutPublicAccessBlock on s3control takes an account id. It has no bucket
+    and no ExpectedBucketOwner parameter.
+    """
+    payload = {
+        "AccountId": ACCOUNT_ID,
+        "PublicAccessBlockConfiguration": dict(_PUBLIC_ACCESS_BLOCK),
+    }
+    s3control.put_public_access_block(**payload)
 
 
 def build_illustration_account() -> boto3.Session:
@@ -106,15 +131,7 @@ def build_illustration_account() -> boto3.Session:
     s3.create_bucket(Bucket="illustration-records")
     _complete_public_access_block(s3, "illustration-records")
     _encrypt_bucket(s3, "illustration-records")
-    s3control.put_public_access_block(
-        AccountId=ACCOUNT_ID,
-        PublicAccessBlockConfiguration={
-            "BlockPublicAcls": True,
-            "IgnorePublicAcls": True,
-            "BlockPublicPolicy": True,
-            "RestrictPublicBuckets": True,
-        },
-    )
+    _account_public_access_block(s3control)
     s3.create_bucket(Bucket="illustration-trail")
     _complete_public_access_block(s3, "illustration-trail")
     _encrypt_bucket(s3, "illustration-trail")

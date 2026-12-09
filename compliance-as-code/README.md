@@ -42,10 +42,13 @@ From the repository root, with the requirements installed:
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-PYTHONPATH=compliance-as-code python3 -m compliance_checks --profile illustration --output /tmp/illustration.json
-PYTHONPATH=compliance-as-code python3 -m compliance_checks --profile gaps --output /tmp/gaps.json
+mkdir -p out
+PYTHONPATH=compliance-as-code python3 -m compliance_checks --profile illustration --output out/illustration.json
+PYTHONPATH=compliance-as-code python3 -m compliance_checks --profile gaps --output out/gaps.json
 pytest
 ```
+
+The output path has to resolve to a file inside the current directory. A path that leaves that directory, including through `..` or a symlink, is refused.
 
 `--profile illustration` builds a synthetic account arranged so the checks pass. Root MFA is overlaid because the simulator cannot turn that field on. The overlay is in `scope.account_summary_overlay` and on the two root observations.
 
@@ -59,4 +62,4 @@ The command does not read ambient AWS credentials and does not call GitHub. `run
 
 ## Tests and workflow
 
-[`.github/workflows/lint-and-test.yml`](../.github/workflows/lint-and-test.yml) installs `requirements.txt`, runs Ruff on this package, the crosswalk, and `tests/`, then runs pytest. No secret is required. AWS tests use moto. The GitHub client is tested with a fake HTTP handler, including a 404, which means "no branch protection".
+[`.github/workflows/lint-and-test.yml`](../.github/workflows/lint-and-test.yml) installs [`requirements.lock`](../requirements.lock) with hash checking and binary wheels only, runs Ruff on this package, the crosswalk, and `tests/`, then runs pytest. No secret is required. AWS tests use moto. The GitHub client is tested with a fake HTTP handler, including a 404, which means "no branch protection".

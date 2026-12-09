@@ -95,7 +95,7 @@ pip install -r requirements.txt
 pytest
 ```
 
-The workflow [`.github/workflows/lint-and-test.yml`](.github/workflows/lint-and-test.yml) runs Ruff and pytest. It does not use cloud credentials.
+The workflow [`.github/workflows/lint-and-test.yml`](.github/workflows/lint-and-test.yml) installs the hashed pins in [`requirements.lock`](requirements.lock) and runs Ruff and pytest. It does not use cloud credentials. `requirements.txt` is the same direct set for a local install.
 
 ## Licence
 
