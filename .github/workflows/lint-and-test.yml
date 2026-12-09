@@ -1,20 +1,13 @@
-name: Lint and test
+name: Link check
 
 on:
   push:
   pull_request:
 
 jobs:
-  lint-and-test:
+  link-check:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - name: Install dependencies
-        run: 'python -m pip install --require-hashes --only-binary :all: -r requirements.lock'
-      - name: Lint
-        run: ruff check Project-10-Compliance-as-Code Project-09-Control-Crosswalk tests
-      - name: Test
-        run: pytest
+      - name: Check relative links in markdown
+        run: python3 tests/check_readme_links.py

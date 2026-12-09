@@ -60,10 +60,12 @@ We could compare the three demos on the same measures. We could not treat the nu
 
 This exercise helped us see that GRC effectiveness is not the number of appetite statements, risks, or treatment plans. CloudPay had nine treatment plans and a completion rate of 0 percent. The gap between identifying a risk and finishing the treatment was the result that mattered.
 
-## Files
-
-- [project-5-group-4-grc-virtual-lab.pdf](project-5-group-4-grc-virtual-lab.pdf) — our 70-page lab report on CloudPay, MediChart, and SaaSCo, including the comparison tables and the CloudPay business impact analysis.
-
 ## Skills Demonstrated
 
 Working a GRC platform across appetite, indicators, a business impact analysis, a register, treatments, and cloud scenarios, and comparing three demonstrations on the same measures, including treatment completion.
+
+## Project Files
+
+[![Group 4 GRC virtual lab – page 1 preview](assets/project-5-group-4-grc-virtual-lab-preview.png)](project-5-group-4-grc-virtual-lab.pdf)
+
+[📄 View the full PDF](project-5-group-4-grc-virtual-lab.pdf) — our 70-page lab report on CloudPay, MediChart, and SaaSCo, including the comparison tables and the CloudPay business impact analysis.
