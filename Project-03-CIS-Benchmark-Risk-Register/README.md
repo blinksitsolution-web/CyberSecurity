@@ -49,10 +49,10 @@ We could score what CIS-CAT marked FAIL. We could not read the configured value,
 
 This exercise helped our group see that a benchmark fail is not yet a risk statement. Likelihood, impact, and a treatment window turn the fail into something a manager can schedule. Leaving the Assessor column as Group 4 is the honest record when the sheet does not split the work.
 
-## Files
-
-- [group-4-cis-cat-top-20-risk-register.xlsx](group-4-cis-cat-top-20-risk-register.xlsx) — our top 20 failed recommendations for MaximSvr001, plus the likelihood, impact, and treatment scale. The CIS-CAT HTML or full export is not in this folder.
-
 ## Skills Demonstrated
 
 Reading a CIS-CAT score, scoring failed benchmark items as likelihood times impact, grouping them into treatment priorities, and leaving the assessor as the group when the file does not split the work.
+
+## Project Files
+
+- [group-4-cis-cat-top-20-risk-register.xlsx](group-4-cis-cat-top-20-risk-register.xlsx) — our top 20 failed recommendations for MaximSvr001, plus the likelihood, impact, and treatment scale. The CIS-CAT HTML or full export is not in this folder.

@@ -93,3 +93,9 @@ These are actions I would take from what I saw. They are not extra observations.
 This exercise helped me understand that a GRC dashboard is a register, not a result. Twelve risks, 35 controls, and four treatments tell me the platform is populated. They do not tell me the controls work.
 
 A control can be Operating and still score 1/5. A review date in the past is a finding even when the rest of the row looks tidy.
+
+## Project Files
+
+[![GRC practice lab – page 1 preview](assets/grc-practice-lab-control-register-mapping-and-lifecycle-preview.png)](grc-practice-lab-control-register-mapping-and-lifecycle.pdf)
+
+[📄 View the full PDF](grc-practice-lab-control-register-mapping-and-lifecycle.pdf) — my six-page lab write-up of the dashboard counts, the six lifecycle controls, their maturity scores, and the review dates.

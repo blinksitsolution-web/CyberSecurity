@@ -42,16 +42,19 @@ The guide’s `cd` path is stale. I run the tests from the current folder instea
 
 Shift 4 winning by 47.51 against a next-best score of 12.04 is why a scored brute force is enough for this ciphertext. The ECB recovery only counts because the oracle is local and the tests lock the result.
 
-## Files
+## Skills Demonstrated
+
+A frequency-scored Caesar brute force, a local ECB byte-at-a-time recovery, and tests that lock both results.
+
+## Project Files
+
+[![Lab 07b cryptography assignment – page 1 preview](assets/LAB-07b-crypto-assignment-preview.png)](LAB-07b-crypto-assignment.pdf)
+
+[📄 View the full PDF](LAB-07b-crypto-assignment.pdf) — five-page trainee guide dated 16 November 2026. The `cd` path inside it is the old folder name.
 
 - [ANSWERS.md](ANSWERS.md) — worked answers, the Caesar score table, and the expected ECB result.
 - [ASSIGNMENT.md](ASSIGNMENT.md) — the question text for the assignment.
 - [STEP-BY-STEP.md](STEP-BY-STEP.md) — the command sequence for the local exercises.
-- [LAB-07b-crypto-assignment.pdf](LAB-07b-crypto-assignment.pdf) — five-page trainee guide dated 16 November 2026. The `cd` path inside it is the old folder name.
 - [caesar.py](caesar.py) — scores the 25 Caesar shifts.
 - [ecb_byte_at_a_time.py](ecb_byte_at_a_time.py) — ECB recovery against the local oracle.
 - [test_caesar.py](test_caesar.py) and [test_ecb_byte_at_a_time.py](test_ecb_byte_at_a_time.py) — the six tests.
-
-## Skills Demonstrated
-
-A frequency-scored Caesar brute force, a local ECB byte-at-a-time recovery, and tests that lock both results.

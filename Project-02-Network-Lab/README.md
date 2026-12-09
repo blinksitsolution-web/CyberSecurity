@@ -81,12 +81,12 @@ This exercise helped me understand the difference between a plan and evidence. T
 
 A display filter and a capture filter are not the same tool. One chooses rows after the capture. The other decides what is recorded.
 
-## Files
-
-- This page is the lab record. No Packet Tracer file, capture, or command transcript is stored beside it.
-
 ## Skills Demonstrated
 
 Subnetting a `/24` into `/26` networks, static and DHCP addressing, default gateways, DNS and HTTP on a server, an extended ACL, and a six-step fault log. Reading DHCP, ARP, DNS, TCP, ICMP, and TLS in Packet Tracer Simulation mode and in Wireshark.
 
 The lab cover assigns the session to EXIN Cyber & IT Security Foundation topics 1.1 (nodes, links, and TCP/IP addressing) and 1.2 (OSI and TCP/IP models, and the protocols above), plus troubleshooting and defence terms from the basic concept list. This lab is bootcamp practice. It is not an EXIN certificate.
+
+## Project Files
+
+This page is the lab record. No Packet Tracer file, capture, or command transcript is stored beside it.

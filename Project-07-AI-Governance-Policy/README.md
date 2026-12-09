@@ -46,10 +46,12 @@ I can describe what the policy requires. I cannot say I am its sole author, beca
 
 This exercise helped me see the difference between an alignment list and a mapping. Naming ISO/IEC 42001 and the NIST AI RMF does not show that a control meets either one. The 3 by 4 score of 12 is useful only because the policy labels it as an illustrative starting estimate.
 
-## Files
-
-- [ai-use-governance-and-security-policy.pdf](ai-use-governance-and-security-policy.pdf) — version 1.0, 37 pages, effective 10 October 2026, including the lifecycle, the scoring scale, and Appendices A to G.
-
 ## Skills Demonstrated
 
 Reading an AI-use policy for its oversight committee, its eight-stage lifecycle, its risk scale, and the point at which an illustrative score stops being a measurement.
+
+## Project Files
+
+[![AI use, governance and security policy – page 1 preview](assets/ai-use-governance-and-security-policy-preview.png)](ai-use-governance-and-security-policy.pdf)
+
+[📄 View the full PDF](ai-use-governance-and-security-policy.pdf) — version 1.0, 37 pages, effective 10 October 2026, including the lifecycle, the scoring scale, and Appendices A to G.

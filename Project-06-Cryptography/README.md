@@ -48,12 +48,15 @@ Questions 1 and 3 are screenshots. I cannot summarise what those images show fro
 
 This exercise helped me understand that sending the key with the ciphertext defeats the encryption, which is the point of the staff-auditor scenario. On the programming side, a local oracle is enough to show the ECB byte-at-a-time pattern. Aiming that script at someone else’s host would be a different act, and I do not do it here.
 
-## Files
-
-- [cryptography-and-secure-web-qa/cryptography-and-secure-web-qa.pdf](cryptography-and-secure-web-qa/cryptography-and-secure-web-qa.pdf) — my seven-page written answers. Questions 2, 4, and 5 are summarised above. Questions 1 and 3 are screenshots.
-- [cryptography-and-secure-web-qa/README.md](cryptography-and-secure-web-qa/README.md) — the same written piece, in the folder that holds the file.
-- [assignment-01-crypto-fundamentals/](assignment-01-crypto-fundamentals/) — Caesar and ECB scripts, answers, the assignment text, the step-by-step guide, tests, and the trainee guide.
-
 ## Skills Demonstrated
 
 Explaining symmetric and asymmetric keys, certificate checks, and an HTTPS request path in my own words, and demonstrating a Caesar brute force and a local ECB byte-at-a-time recovery with tests.
+
+## Project Files
+
+[![Cryptography and secure web Q&A – page 1 preview](cryptography-and-secure-web-qa/assets/cryptography-and-secure-web-qa-preview.png)](cryptography-and-secure-web-qa/cryptography-and-secure-web-qa.pdf)
+
+[📄 View the full PDF](cryptography-and-secure-web-qa/cryptography-and-secure-web-qa.pdf) — my seven-page written answers. Questions 2, 4, and 5 are summarised above. Questions 1 and 3 are screenshots.
+
+- [cryptography-and-secure-web-qa/README.md](cryptography-and-secure-web-qa/README.md) — the same written piece, in the folder that holds the file.
+- [assignment-01-crypto-fundamentals/](assignment-01-crypto-fundamentals/) — Caesar and ECB scripts, answers, the assignment text, the step-by-step guide, tests, and the trainee guide.

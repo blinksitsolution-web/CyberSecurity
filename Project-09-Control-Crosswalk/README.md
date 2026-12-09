@@ -55,7 +55,11 @@ I read one public text of the Act and a Commission PDF for sections 17 and 28 to
 
 This exercise helped me understand why a commentary’s section numbering has to lose to the Act text. The eight principles sit together in section 17. They are not sections 17 to 24. Section 23 is purpose awareness. Section 28 is security. I keep that distinction in the map so a later check does not cite the wrong duty.
 
-## Files
+## Skills Demonstrated
+
+Reading a statute section by section, refusing a commentary’s numbering when the Act text disagrees, and keeping one YAML file as the source for the table, the extracts, and the checks.
+
+## Project Files
 
 - [crosswalk.yaml](crosswalk.yaml) — the source map: Act sections, Annex A identifiers, 2017 Trust Services Criteria, policy controls, and the fifteen checks.
 - [act843-iso27001-soc2.md](act843-iso27001-soc2.md) — the same map as a readable table, plus how I read the sections.
@@ -63,7 +67,3 @@ This exercise helped me understand why a commentary’s section numbering has to
 - [policy-controls.csv](policy-controls.csv) — the draft capstone controls and the framework identifiers they sit against.
 - [automated-checks.csv](automated-checks.csv) — the fifteen checks and their pass rules.
 - [render_crosswalk.py](render_crosswalk.py) — regenerates the markdown and CSV files from the YAML.
-
-## Skills Demonstrated
-
-Reading a statute section by section, refusing a commentary’s numbering when the Act text disagrees, and keeping one YAML file as the source for the table, the extracts, and the checks.

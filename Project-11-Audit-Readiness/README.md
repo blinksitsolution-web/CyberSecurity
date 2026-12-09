@@ -54,13 +54,13 @@ There is no customer account. The 14 failures are the simulator. Every evidence 
 
 This exercise helped me keep an assumption, a rehearsal, and an opinion in different sentences. I can tell a fictional board what I would close first. I cannot sign that as an audit opinion.
 
-## Files
+## Skills Demonstrated
+
+Separating an assumption from an observation, asking for evidence that would show a control across a period, and writing the advice a buyer would receive without turning a simulator result into an audit opinion.
+
+## Project Files
 
 - [gap-assessment.md](gap-assessment.md) — 22 rows: registration and privacy duties, the fifteen synthetic check results, and the buyer’s question about a SOC 2 or ISO certificate.
 - [evidence-request-list.md](evidence-request-list.md) — seventeen requests, each marked not requested, with the role that would own it.
 - [tod-toe-test-plan.md](tod-toe-test-plan.md) — design and operating-effectiveness procedures for the six Project 6 controls and the fifteen checks. Conclusions are blank or “not tested”.
 - [advisory-memo.md](advisory-memo.md) — my memo to the fictional directors: what not to claim, what to close, and what to send a buyer. “You” in that memo is the company.
-
-## Skills Demonstrated
-
-Separating an assumption from an observation, asking for evidence that would show a control across a period, and writing the advice a buyer would receive without turning a simulator result into an audit opinion.
