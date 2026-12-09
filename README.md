@@ -1,92 +1,67 @@
-# James Ackah-Blay — GRC portfolio
+# James Ackah-Blay
 
-James Ackah-Blay is based in Aiyinasi, Ghana. This repository is his GRC and IT audit portfolio from two courses that are still in progress. Neither course is a certification.
+GRC and IT audit portfolio. The work maps SOC 2, ISO/IEC 27001:2022, and Ghana's Data Protection Act, 2012 (Act 843) to controls, reviews evidence, and sets out what a company should fix before an audit.
 
-- **Maxim Nyansa cybersecurity bootcamp** — 12 weeks, 5 October–25 December 2026
-- **YesYouCan CyberSecure** — February–December 2026
+James Ackah-Blay is based in Aiyinasi, Ghana. The repository holds submitted coursework from two courses that are still in progress, plus three portfolio pieces written for GRC specialist practice. Group work is labelled as group work. Trinity Valley Health Partners, CloudPay, MediChart, SaaSCo, Adepa Logistics, YESYOUCAN's Adverse Platform, and SikaStack Ltd are training scenarios.
 
-Completed credentials already recorded in this portfolio, and not re-checked for this revision:
+[![Lint and test](https://github.com/blinksitsolution-web/CyberSecurity/actions/workflows/lint-and-test.yml/badge.svg)](https://github.com/blinksitsolution-web/CyberSecurity/actions/workflows/lint-and-test.yml)
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue)](LICENSE)
+
+## Contact
+
+- Email: [jamesblay80@gmail.com](mailto:jamesblay80@gmail.com)
+- LinkedIn: [linkedin.com/in/jamesackahblay](https://www.linkedin.com/in/jamesackahblay)
+
+## Projects
+
+Folders are numbered in course order. Maxim Nyansa weeks follow the bootcamp calendar. YesYouCan Project 4 sits at its November 2026 date. The capstone and the three later portfolio pieces close the list. Each project README keeps the original course name.
+
+YesYouCan Project 4 is portfolio project 05. YesYouCan Project 5, Group 4, is portfolio project 04. They are different assignments.
+
+| No. | Title | Frameworks | Type | Key deliverable |
+| --- | --- | --- | --- | --- |
+| 01 | [GRC practice lab](Project-01-GRC-Practice-Lab/) | NIST CSF 2.0, named as a mapping example | Individual. Maxim Nyansa Week 1 | [Write-up](Project-01-GRC-Practice-Lab/grc-practice-lab-control-register-mapping-and-lifecycle.pdf) |
+| 02 | [Network lab](Project-02-Network-Lab/) | EXIN Cyber & IT Security Foundation topics 1.1 and 1.2, as practice | Individual. Maxim Nyansa Week 2 | [Lab notes](Project-02-Network-Lab/) |
+| 03 | [CIS benchmark risk register](Project-03-CIS-Benchmark-Risk-Register/) | CIS Microsoft Windows 11 Benchmark, CIS Controls v8 | Group 4. Maxim Nyansa Week 3 | [Top 20 register](Project-03-CIS-Benchmark-Risk-Register/group-4-cis-cat-top-20-risk-register.xlsx) |
+| 04 | [GRC virtual lab](Project-04-GRC-Virtual-Lab/) | Risk appetite, KRIs, and business impact analysis. ISO 27001 appears as a stated obligation in the demonstration data | Group 4. Maxim Nyansa Week 4 and YesYouCan Project 5 | [Report](Project-04-GRC-Virtual-Lab/project-5-group-4-grc-virtual-lab.pdf) |
+| 05 | [System risk assessment](Project-05-System-Risk-Assessment/) | NIST SP 800-30, NIST SP 800-53, CIS Controls, NIST CSF 2.0, HIPAA | Individual. YesYouCan Project 4 | [Assessment](Project-05-System-Risk-Assessment/project-4-exchange-and-cisco-asa-risk-assessment.pdf) |
+| 06 | [Cryptography](Project-06-Cryptography/) | Symmetric and asymmetric cryptography, hashing, and TLS | Individual. Maxim Nyansa Week 7 | [Questions](Project-06-Cryptography/cryptography-and-secure-web-qa/) and [assignment](Project-06-Cryptography/assignment-01-crypto-fundamentals/) |
+| 07 | [AI governance policy](Project-07-AI-Governance-Policy/) | ISO/IEC 27001, 27002, 42001, and 23894; NIST AI RMF; NIST CSF | Coursework filed with Maxim Nyansa Week 11. The PDF does not name co-authors | [Policy](Project-07-AI-Governance-Policy/ai-use-governance-and-security-policy.pdf) |
+| 08 | [Practical IT audit](Project-08-Practical-IT-Audit/) | IT general controls and IT application controls | Capstone. YesYouCan Project 6. The brief is a group project; the policies are draft capstone work | [YYC-ACP-001](Project-08-Practical-IT-Audit/policies/YYC-ACP-001-access-control-policy.md) and [YYC-FIN-002](Project-08-Practical-IT-Audit/policies/YYC-FIN-002-financial-application-controls-policy.md) |
+| 09 | [Control crosswalk](Project-09-Control-Crosswalk/) | Act 843, ISO/IEC 27001:2022 Annex A, SOC 2 2017 Trust Services Criteria | Individual portfolio work | [Crosswalk](Project-09-Control-Crosswalk/act843-iso27001-soc2.md) |
+| 10 | [Compliance as code](Project-10-Compliance-as-Code/) | The same three frameworks, as checks a system can run | Individual portfolio work | [Checks and hashed evidence](Project-10-Compliance-as-Code/) |
+| 11 | [Audit readiness](Project-11-Audit-Readiness/) | Act 843, ISO/IEC 27001:2022, SOC 2 | Training scenario. SikaStack Ltd is fictional | [Advisory memo](Project-11-Audit-Readiness/advisory-memo.md) |
+
+## Competencies
+
+The pieces above are the work of a GRC specialist at a compliance-automation practice: turn a framework or a statute into a control, review the evidence, and advise before an audit.
+
+- **SOC 2.** 2017 Trust Services Criteria are the SOC 2 column of the [crosswalk](Project-09-Control-Crosswalk/act843-iso27001-soc2.md) and of each automated check.
+- **ISO/IEC 27001:2022.** Annex A identifiers sit on the same rows, including the draft capstone controls.
+- **Ghana Act 843.** Key duties are cited by section, with the security duty at section 28 and purpose awareness at section 23. Section numbers still need a Gazette check before customer use.
+- **Control mapping.** One YAML file is the source for the markdown table, the CSV extracts, and the checks.
+- **Evidence review.** Each check writes JSON with a UTC timestamp and a SHA-256 hash. The Project 6 note states why a draft policy is not yet an audit criterion.
+- **Audit readiness.** Project 11 is a gap assessment, an evidence request list, a test of design and a test of operating effectiveness, and a customer-style memo. The company is fictional, and the memo is not an audit opinion.
+- **Compliance automation.** Project 10 runs fifteen AWS and GitHub checks against a synthetic account. Tests use moto and do not need cloud credentials.
+
+## Tools
+
+GRC Practice Lab, Cisco Packet Tracer, Wireshark, Python, pytest, boto3, moto, GitHub Actions, and Ruff. The Group 4 register was built from a CIS-CAT Pro Assessor export. That scan is group work.
+
+## Certifications and training
+
+Recorded here as already stated, and not re-checked for this revision:
 
 - AWS Certified Solutions Architect – Associate
 - AWS Certified Cloud Practitioner
 - APIsec University courses, completed, with Credly badges
 
-**Email:** [jamesblay80@gmail.com](mailto:jamesblay80@gmail.com)  
-**LinkedIn:** [linkedin.com/in/jamesackahblay](https://www.linkedin.com/in/jamesackahblay)
+Training in progress. Neither course is a certification:
 
-Trinity Valley Health Partners, CloudPay, MediChart, SaaSCo, Adepa Logistics, and SikaStack Ltd are training scenarios. YESYOUCAN in the Project 6 policies is the training provider's simulated environment, not an employer. Group work is labelled as group work. Draft policies are not described as approved.
+- Maxim Nyansa cybersecurity bootcamp, 12 weeks, 5 October–25 December 2026
+- YesYouCan CyberSecure, February–December 2026
 
-## How to read this repository
-
-| Folder | What it is |
-| --- | --- |
-| [yes-you-can-cybersecure](yes-you-can-cybersecure/) | Course projects. Project 4 is an individual risk assessment. Project 6 is the practical IT audit, including the two draft capstone policies. |
-| [week-01-foundations](week-01-foundations/) through [week-12-incident-response-capstone](week-12-incident-response-capstone/) | Maxim Nyansa weeks. Several weeks have no submitted file. The pages say so. |
-| [framework-crosswalk](framework-crosswalk/) | Act 843 mapped to ISO/IEC 27001:2022 Annex A and the SOC 2 2017 Trust Services Criteria, including the capstone policy controls. |
-| [compliance-as-code](compliance-as-code/) | Fifteen AWS and GitHub checks, JSON evidence with a timestamp and SHA-256, tests, and a workflow that needs no secrets. |
-| [audit-readiness](audit-readiness/) | A readiness pack for fictional SikaStack Ltd: gaps, an evidence request list, a test plan, and an advisory memo. |
-
-## Names that are easy to mix up
-
-| Label | What it actually is | Who |
-| --- | --- | --- |
-| Project 4 | Individual NIST SP 800-30 assessment of Microsoft Exchange Server 2019 and a Cisco ASA 5516-X, for fictional Trinity Valley Health Partners. Cover date November 2026. The report body cites sources accessed 2 November 2026. | James Ackah-Blay |
-| Project 5, Group 4 | GRC virtual lab on the demonstration datasets CloudPay, MediChart, and SaaSCo. File date 30 October 2026. | Group 4. Individual sections are not split. |
-| Group 4 CIS register | Top 20 risks from a CIS-CAT scan of Windows 11 host `MaximSvr001`, 21 October 2026. Not Exchange, and not the ASA. | Group 4 |
-| Project 6 | Practical IT audit of the Adverse Platform and Microsoft 365. Policies YYC-ACP-001 and YYC-FIN-002 are draft version 0.9 and are not effective. | Drafts filed as James's capstone policy work. The brief itself is a group project. The rest of the audit file is not in this repository. |
-| Week 12 | Maxim Nyansa incident-response week, 21–25 December 2026. Not started here. | — |
-| AI policy | A 37-page policy, version 1.0, effective date on the document 10 October 2026, status Submission-Ready. The PDF names the author as Compliance / InfoSec. A copy of the same file was supplied under a name beginning "Group 4"; the document text does not say Group 4. | Filed as coursework James prepared. Co-authors, if any, are not named in the PDF. |
-
-## What each project demonstrates
-
-| Project | What it shows |
-| --- | --- |
-| [Project 4 risk assessment](yes-you-can-cybersecure/project-4-it-system-risk-assessment/) | NIST SP 800-30, a 5×5 score, and control references to NIST SP 800-53, CIS Controls, NIST CSF 2.0, and HIPAA. Twenty open risks. Highest score in the register is ASA-03 at 25. Residual scores are planned, not measured. |
-| [Project 5, Group 4 lab](week-04-security-management/group-4-grc-virtual-lab/) | Risk appetite, KRIs, business impact analysis, a risk register, and treatment plans on demonstration data. Treatment completion in the group's tables is 0% for CloudPay and the enterprise portfolio, and 10% for MediChart. |
-| [Group 4 CIS top 20](week-03-systems-and-hardening/group-4-cis-benchmark-top-20/) | Turning a benchmark export into a scored register with the setting and the GPO path. The sheet's note records 84 of 416 checks passed. |
-| [Project 6 policies](yes-you-can-cybersecure/project-6-practical-it-audit/) | Draft access-control and commission-control policies mapped to six ITGC and ITAC areas, and an honest list of why they are not yet audit criteria. |
-| [GRC practice lab](week-01-foundations/grc-practice-lab-control-lifecycle/) | Reading a control lifecycle: stage, maturity, owner, and review date. Six displayed scores average 1.67/5. |
-| [AI governance policy](week-11-ai-soc-automation/ai-use-governance-and-security-policy/) | An AI use and security policy aligned, in its own section 33, to ISO/IEC 27001, 27002, 42001, and 23894, and to the NIST AI RMF. Scores in the appendix are illustrations. |
-| [Cryptography coursework](week-07-cryptography/) | Written answers, and a Week 7 assignment with tests for a Caesar cipher and an ECB exercise. |
-| [Network lab](week-02-tcp-ip-networking/packet-tracer-and-wireshark-network-lab/) | A `/26` plan, DHCP, an extended ACL, and how to read a capture. Packet files are not in the folder. |
-| [Crosswalk](framework-crosswalk/) | Act 843 duties mapped to Annex A and SOC 2, with the capstone controls on the same map. |
-| [Compliance checks](compliance-as-code/) | Checks a system can run, with hashed JSON evidence. |
-| [SikaStack readiness pack](audit-readiness/sikastack-ltd/) | How to tell a company, before an audit, what is missing and what evidence to collect. The company is fictional. |
-
-## Skills mapped to GRC specialist work
-
-The work below is the work of turning SOC 2, ISO/IEC 27001:2022, and Act 843 into controls a system can check, reviewing the evidence, and advising before an audit. That is the work described for a GRC specialist at a compliance-automation company such as Afranta. This repository is not a claim of employment there, and it is not a claim of a completed customer audit.
-
-| Skill | Where it is shown | Limit |
-| --- | --- | --- |
-| Map a legal duty to ISO and SOC 2 controls | [Crosswalk](framework-crosswalk/act843-iso27001-soc2.md) | Section numbers need a Gazette check before customer use. Not a Statement of Applicability. |
-| Write a control a system can test | [Fifteen checks](compliance-as-code/) and the pass rules in the YAML | Synthetic accounts only. Not a production connector. |
-| Produce hashed evidence | JSON bundles in [examples](compliance-as-code/examples/) | The hash covers the synthetic result. It does not make the account real. |
-| Review whether a policy can be used as audit criteria | [Project 6 gap note](yes-you-can-cybersecure/project-6-practical-it-audit/policy-gap-assessment.md) | The policies are draft 0.9. |
-| Plan a test of design and a test of operating effectiveness | [Test plan](audit-readiness/sikastack-ltd/tod-toe-test-plan.md) | Conclusions for Project 6 are blank. The SikaStack column is a rehearsal. |
-| Ask for evidence before an audit | [Evidence request list](audit-readiness/sikastack-ltd/evidence-request-list.md) | Nothing was requested from a person. |
-| Advise in writing | [Memo](audit-readiness/sikastack-ltd/advisory-memo.md) | Fictional company. Not legal advice. |
-| Assess technology risk | [Project 4](yes-you-can-cybersecure/project-4-it-system-risk-assessment/) and the [Group 4 lab](week-04-security-management/group-4-grc-virtual-lab/) | Training scenarios. Group figures are the group's. |
-| Read a control register | [Week 1 lab](week-01-foundations/grc-practice-lab-control-lifecycle/) | Dashboard counts, not a finished framework mapping. The write-up says the mapping screenshot is missing. |
-
-## Week-by-week
-
-| Week | Dates | Topic | In this repository |
-| --- | --- | --- | --- |
-| 1 | 5–9 Oct 2026 | Foundations | [GRC practice lab](week-01-foundations/grc-practice-lab-control-lifecycle/) |
-| 2 | 12–16 Oct 2026 | TCP/IP | [Network lab](week-02-tcp-ip-networking/packet-tracer-and-wireshark-network-lab/) |
-| 3 | 19–23 Oct 2026 | Systems and hardening | [Group 4 CIS top 20](week-03-systems-and-hardening/group-4-cis-benchmark-top-20/) |
-| 4 | 26–30 Oct 2026 | Security management | [Group 4 GRC lab](week-04-security-management/group-4-grc-virtual-lab/) |
-| 5 | 2–6 Nov 2026 | Application security | No deliverable filed |
-| 6 | 9–13 Nov 2026 | Database security | No deliverable filed |
-| 7 | 16–20 Nov 2026 | Cryptography | [Questions](week-07-cryptography/cryptography-and-secure-web-qa/) and [assignment](week-07-cryptography/assignment-01-crypto-fundamentals/) |
-| 8 | 23–27 Nov 2026 | Identity and access | No deliverable filed |
-| 9 | 30 Nov–4 Dec 2026 | Cloud security | No deliverable filed |
-| 10 | 7–11 Dec 2026 | Vulnerability assessment | No deliverable filed |
-| 11 | 14–18 Dec 2026 | AI and automation | [AI policy](week-11-ai-soc-automation/ai-use-governance-and-security-policy/), written in October and filed with this topic |
-| 12 | 21–25 Dec 2026 | Incident response | Not started. The YesYouCan capstone policies are [Project 6](yes-you-can-cybersecure/project-6-practical-it-audit/), which is a different course. |
-
-## Run the tests
+## Tests
 
 ```bash
 python3 -m venv .venv
@@ -95,8 +70,8 @@ pip install -r requirements.txt
 pytest
 ```
 
-The workflow [`.github/workflows/lint-and-test.yml`](.github/workflows/lint-and-test.yml) installs the hashed pins in [`requirements.lock`](requirements.lock) and runs Ruff and pytest. It does not use cloud credentials. `requirements.txt` is the same direct set for a local install.
+[Lint and test](.github/workflows/lint-and-test.yml) installs the hashed pins in [requirements.lock](requirements.lock) and runs Ruff and pytest. It does not use cloud credentials.
 
 ## Licence
 
-Code and portfolio text in this repository are under the [MIT Licence](LICENSE). The course PDFs remain coursework artefacts. ISO, AICPA, and CIS publications are not reproduced beyond short control labels.
+Code and portfolio text are under the [MIT Licence](LICENSE). Course PDFs remain coursework. ISO, AICPA, and CIS publications are not reproduced beyond short control labels.

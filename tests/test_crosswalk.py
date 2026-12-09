@@ -5,7 +5,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "framework-crosswalk"))
+sys.path.insert(0, str(ROOT / "Project-09-Control-Crosswalk"))
 
 from render_crosswalk import (  # noqa: E402
     CHECKS,
