@@ -4,7 +4,7 @@ Portfolio project 03. Original course label: Maxim Nyansa Week 3, security contr
 
 ## Overview
 
-Group 4 recorded the top 20 failed recommendations from a CIS-CAT Pro Assessor run against one Windows 11 host. James Ackah-Blay is a member of Group 4. The workbook’s Assessor column is “Group 4” on every row. It does not say which rows he wrote, so this page does not assign any row to him.
+Our group recorded the top 20 failed recommendations from a CIS-CAT Pro Assessor run against one Windows 11 host. I am a member of Group 4. The workbook’s Assessor column is “Group 4” on every row. It does not say which rows I wrote, so this page does not assign any row to me.
 
 The source note in the workbook is CIS-CAT Pro Assessor v4.67.0, host MaximSvr001, CIS Microsoft Windows 11 Enterprise Benchmark v5.1.0, profile Level 1 plus BitLocker, run Wednesday 21 October 2026 at 12:36:58. The reported score is 84/416 (20 percent): 84 pass, 332 fail, and 2 manual. This file is the top 20 only. It is not the full set of 416 recommendations, and the HTML assessment evidence is not in the folder.
 

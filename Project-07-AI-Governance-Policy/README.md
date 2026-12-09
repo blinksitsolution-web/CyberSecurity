@@ -4,7 +4,7 @@ Portfolio project 07. Original course label: Maxim Nyansa Week 11, AI governance
 
 ## Overview
 
-The file is a 37-page internal policy, version 1.0, status “Internal - (Submission-Ready)”, effective 10 October 2026, next review 10 October 2027. The document owner and the version-history author are Compliance / Information Security. The file properties use the same author string. James Ackah-Blay’s name does not appear in the policy text. A filename used when the file was supplied began “Group 4”. The text itself does not say Group 4 and does not divide the work, so this page does not call it a group paper and does not call it his sole-authored policy. It is filed here as the coursework copy.
+The file is a 37-page internal policy, version 1.0, status “Internal - (Submission-Ready)”, effective 10 October 2026, next review 10 October 2027. The document owner and the version-history author are Compliance / Information Security. The file properties use the same author string. My name does not appear in the policy text. A filename used when the file was supplied began “Group 4”. The text itself does not say Group 4 and does not divide the work, so this page does not call it a group paper and does not call it my sole-authored policy. I have filed it here as the coursework copy.
 
 The approval table records signatures dated 10 October 2026 for the policy owner, information security, compliance, data protection, and executive management. Those names stay in the PDF and are not repeated here.
 

@@ -4,7 +4,7 @@ Portfolio project 11. Original course label: none. This is a fictional training 
 
 ## Overview
 
-James Ackah-Blay wrote a pre-audit pack for SikaStack Ltd, a company that exists only in this exercise. The pack is a gap assessment, an evidence request list, a test of design and a test of operating effectiveness, and a memo to the fictional directors. He is the author of the scenario. He is not engaged by the company.
+I wrote a pre-audit pack for SikaStack Ltd, a company that exists only in this exercise. The pack is a gap assessment, an evidence request list, a test of design and a test of operating effectiveness, and a memo to the fictional directors. I am the author of the scenario. I am not engaged by the company.
 
 Nothing in the pack was observed in a customer account. Technical gaps are the synthetic `gaps` profile from [Project 10](../Project-10-Compliance-as-Code/). Microsoft 365, Entra ID, and a live audit are out of scope.
 
@@ -16,7 +16,7 @@ Show what a GRC specialist would put in front of a buyer who wants comfort on se
 
 The company facts are written down as assumptions so the pack has a subject. The fifteen checks were rehearsed once, on 9 December 2026, against moto. The memo, the gap table, and the test plan all use that rehearsal and say it is not a customer result. Framework labels come from the [crosswalk](../Project-09-Control-Crosswalk/).
 
-The memo is addressed to the fictional directors. “You” in that memo is the company. Where the memo refers to the author, it uses his name and then “he”.
+The memo is addressed to the fictional directors. “You” in that memo is the company. Where the memo refers to me, it uses “I”.
 
 ## Key Findings
 
@@ -44,7 +44,7 @@ The memo’s list, if the scenario were the true position of a real account:
 - Write a breach procedure and an access procedure. Do not copy a 72-hour figure from the GDPR into the procedure and call it Act 843.
 - Send a buyer the registration status, the privacy notice, the processor list, and a one-page table of control, evidence, and gap. Where the evidence is a configuration export, include the time and a SHA-256 hash. Do not send a screenshot and call it operating effectiveness for a year.
 
-He can rehearse the checks again against a synthetic account. He cannot connect them to a real account from this portfolio, and he has not done so.
+I can rehearse the checks again against a synthetic account. I cannot connect them to a real account from this portfolio, and I have not done so.
 
 ## Files
 

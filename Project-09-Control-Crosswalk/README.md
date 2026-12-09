@@ -4,7 +4,7 @@ Portfolio project 09. Original course label: none. This is individual portfolio 
 
 ## Overview
 
-James Ackah-Blay mapped key duties in Ghana’s Data Protection Act, 2012 (Act 843) to ISO/IEC 27001:2022 Annex A and the 2017 Trust Services Criteria, then placed the draft capstone controls and the fifteen automated checks on the same map. `crosswalk.yaml` is the source. The markdown table and the CSV files are rendered from it. The checks in Project 10 load this file at runtime, and the tests fail if a check identifier or a catalogue identifier is missing.
+I mapped key duties in Ghana’s Data Protection Act, 2012 (Act 843) to ISO/IEC 27001:2022 Annex A and the 2017 Trust Services Criteria, then placed the draft capstone controls and the fifteen automated checks on the same map. `crosswalk.yaml` is the source. The markdown table and the CSV files are rendered from it. The checks in Project 10 load this file at runtime, and the tests fail if a check identifier or a catalogue identifier is missing.
 
 This is a portfolio working paper. It is not legal advice, not a Statement of Applicability, and not an audit opinion. It does not cover every section of the Act.
 
@@ -41,7 +41,7 @@ The policy rows point at draft YYC-ACP-001 and YYC-FIN-002 and say those drafts 
 
 The working paper’s own list, before any of this is used with a customer:
 
-- Confirm the Gazette text of every section he intends to quote, especially sections other than 17 and 28 to 31.
+- Confirm the Gazette text of every section I intend to quote, especially sections other than 17 and 28 to 31.
 - Use the Commission’s current registration form. The Act is not the form.
 - Check whether a SOC 2 report for that customer includes the privacy category. The common criteria alone do not cover the P-series rows.
 - Re-check an Annex A identifier if a later amendment of ISO/IEC 27001 changes a control. The 2022 identifiers were used.

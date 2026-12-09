@@ -4,7 +4,7 @@ Portfolio project 04. Original course label: Maxim Nyansa Week 4 and YesYouCan C
 
 ## Overview
 
-Group 4’s report, titled “Project 5 – Group GRC Virtual Lab Work (Group 4)”, is a 70-page assessment of three demonstration datasets in the GRC Practice Lab. The file properties name the author as Group 4. James Ackah-Blay is a member of that group. The report is written as “we” and does not name individual authors or divide sections by person, so this page does not assign any finding to him.
+Our group’s report, titled “Project 5 – Group GRC Virtual Lab Work (Group 4)”, is a 70-page assessment of three demonstration datasets in the GRC Practice Lab. The file properties name the author as Group 4. I am a member of that group. The report is written as “we” and does not name individual authors or divide sections by person, so this page does not assign any finding to me.
 
 The report says the results are demonstration findings, not independent audits of real organisations. CloudPay, MediChart, and the enterprise portfolio (described in the coursework as SaaSCo) are the three demonstrations.
 
@@ -14,7 +14,7 @@ The report lists eight objectives: document risk appetite, configure key risk in
 
 ## Approach
 
-For each dataset the group loaded the demo, reviewed what was already there, added appetite statements, KRIs, risks, treatments, and cloud scenarios, and read the dashboards. They also wrote a business impact analysis for three CloudPay processes. The report says the assessment uses the information displayed in the lab and the configurations entered during the exercise.
+For each dataset our group loaded the demo, reviewed what was already there, added appetite statements, KRIs, risks, treatments, and cloud scenarios, and read the dashboards. We also wrote a business impact analysis for three CloudPay processes. The report says the assessment uses the information displayed in the lab and the configurations entered during the exercise.
 
 ## Key Findings
 
