@@ -1,35 +1,67 @@
-# Project 6 — Practical IT audit (training simulation)
+# Practical IT audit: draft policies
 
-Portfolio project 08. Original course label: YesYouCan CyberSecure Project 6, Practical IT Audit. The brief is a group project. The policies below are filed as James Ackah-Blay's draft capstone work.
+Portfolio project 08. Original course label: YesYouCan CyberSecure Project 6, the group internship simulation. The brief is a group project. The two policies below are filed as James Ackah-Blay’s draft capstone. They are not a group submission, and management approval is not recorded.
 
-| | |
-| --- | --- |
-| Context | YesYouCan CyberSecure internship project, Practical IT Audit, dated in the brief as due 8 December 2026. The organisation in the scenario is the training provider's own simulated environment. |
-| Scope | Two training systems: the YESYOUCAN Adverse Platform (learning and finance) and Microsoft 365. Six controls: three Microsoft 365 IT general controls, two Adverse Platform IT general controls, and one IT application control. |
-| Method | Risk-based IT audit as set in the brief: planning, walkthrough, test of design, test of operating effectiveness, evidence, reporting, and remediation follow-up. A screenshot alone is not a conclusion. |
-| Frameworks | IT general controls and IT application controls. The brief does not require an ISO or SOC 2 opinion. The [crosswalk](../Project-09-Control-Crosswalk/) later maps these policy controls to Act 843, ISO/IEC 27001:2022 Annex A, and the 2017 Trust Services Criteria. |
-| Deliverables in this folder | Draft policies YYC-ACP-001 and YYC-FIN-002, version 0.9, in PDF and markdown, and a coverage note against the brief. |
-| Role | James Ackah-Blay. The brief assigns the project to a group and splits GRC and IT audit duties. The policies are filed as his draft capstone work. They are not described as a group-approved submission, because no approval record is in the repository. |
-| Outcome | The drafts cover the topics the brief lists. They are not effective. The rest of the audit file (planning memorandum, risk and control matrix, working papers, report) is not in this repository. No test result and no grade is claimed. |
+## Overview
 
-YESYOUCAN CyberSecure LLC in these documents is the training scenario. It is not an employer, and the policies are not evidence that the platform meets the requirements.
+Two draft policies, version 0.9, for the training systems in the brief: Microsoft 365 and the YESYOUCAN Adverse Platform (LMS and Finance). Each policy exists as markdown and as a PDF of the same version. A short gap note compares the drafts with the topics the brief said the policies must cover.
 
-## Controls named in the brief
+Both covers say the same thing: draft, not approved, effective date not assigned, and not a policy of an employer. The controlled-document notice says the text does not establish historical audit criteria and is not evidence that a control operates.
 
-| Control | System | What the brief says to test |
-| --- | --- | --- |
-| M365-ITGC-01 User access provisioning and deprovisioning | Microsoft 365 | Approval, creation, change, disablement, and removal. |
-| M365-ITGC-02 Multifactor authentication | Microsoft 365 | Configuration and enforcement for the accounts in scope. |
-| M365-ITGC-03 Privileged access management | Microsoft 365 | Whether Global Administrator and other privileged roles are authorized and restricted. |
-| ADV-ITGC-01 Authentication and session security | Adverse Platform | Session timeout, login attempts, lockout, passwords, and MFA. |
-| ADV-ITGC-02 Role-based access control | Adverse Platform | Whether administrators, instructors, students, and other users match their roles. |
-| ADV-ITAC-01 Commission configuration and calculation | Adverse Platform | Whether type, rate, and calculations follow approved business requirements. |
+The rest of the audit file the brief describes (planning memo, engagement letter, risk and control matrix, working papers, evidence package, audit report, and corrective-action plan) is not in this folder. Meeting links and passcodes from the brief are not stored here.
+
+## Objective
+
+Write the access-control policy and the financial application-control policy the brief required, so a later design test can see whether the draft would address the stated risks. The drafts are not written to be used as criteria for a test of operating effectiveness.
+
+## Approach
+
+YYC-ACP-001 covers Microsoft 365 and the Adverse Platform: requests and approvals, provisioning and removal, MFA, privileged access, passwords, lockout and session timeout, role-based access, and reviews. YYC-FIN-002 covers commission and fee configuration on the Adverse Platform Finance module: types, values, change approval, calculation, processor fees, reconciliation, and exceptions.
+
+The gap note compares each required topic with a section number and records what is still missing. No system was tested. No score is claimed.
+
+## Key Findings
+
+The gap note’s conclusion is that the drafts cover the topics the brief listed, and that they are still not audit criteria.
+
+Access-control gaps recorded in the note:
+
+- Approver roles are still placeholders.
+- The 24-hour offboarding window is proposed, not approved.
+- MFA exclusions have no owner and no attached record.
+- No privileged-role export is included. The policy says a screenshot is not evidence for a period.
+- The role-permission matrix is required and is not attached.
+- Annex 2 proposes 12-character passwords and marks every technical value “Approve / revise”.
+- Session settings (10 failures, a 15-minute lockout, and the two timeouts) are proposals.
+- Quarterly and semiannual review frequencies are proposals.
+
+Finance gaps recorded in the note:
+
+- Annex 3, the rule register, is blank, so no commission type is approved.
+- Annex 1 amounts are labelled illustrative. They are not rates.
+- No change ticket, no processor agreement, and no monthly reconciliation are in the folder.
+- The independent-calculation examples are illustrations.
+- Exception fields are defined. No exception log is included.
+
+The automated password check in Project 10 uses a different baseline (14 characters) for a synthetic AWS account. That number is not the 12-character proposal in Annex 2, and Annex 2 is not approved.
+
+## Recommendations
+
+From the gap note, before either draft could be used as a criterion:
+
+- Obtain the approval the cover still marks as pending, assign an effective date, and replace the placeholder owners.
+- Complete Annex 2 (access) and Annex 3 (finance), or leave the design test as “criterion not set”.
+- Attach the role matrix, a role export, and a real exception log before any operating-effectiveness test.
+- Keep design and operating effectiveness apart. A test of design can ask whether an approved policy would address the risk. A test of operating effectiveness cannot conclude against a policy that is not effective.
 
 ## Files
 
-- [YYC-ACP-001 markdown](policies/YYC-ACP-001-access-control-policy.md) and [PDF](policies/YYC-ACP-001-access-control-policy.pdf)
-- [YYC-FIN-002 markdown](policies/YYC-FIN-002-financial-application-controls-policy.md) and [PDF](policies/YYC-FIN-002-financial-application-controls-policy.pdf)
-- [Policy gap assessment](policy-gap-assessment.md)
-- [Test of design and test of operating effectiveness template](../Project-11-Audit-Readiness/tod-toe-test-plan.md), which uses these six controls and leaves the conclusions blank
+- [policies/YYC-ACP-001-access-control-policy.md](policies/YYC-ACP-001-access-control-policy.md) — draft access-control policy, version 0.9, not effective. The markdown follows the PDF.
+- [policies/YYC-ACP-001-access-control-policy.pdf](policies/YYC-ACP-001-access-control-policy.pdf) — the same draft as a six-page PDF.
+- [policies/YYC-FIN-002-financial-application-controls-policy.md](policies/YYC-FIN-002-financial-application-controls-policy.md) — draft commission and fee policy, version 0.9, not effective. Annex 1 figures are illustrative.
+- [policies/YYC-FIN-002-financial-application-controls-policy.pdf](policies/YYC-FIN-002-financial-application-controls-policy.pdf) — the same draft as a six-page PDF.
+- [policy-gap-assessment.md](policy-gap-assessment.md) — topic-by-topic comparison of the drafts with the brief, and the reason they are not yet audit criteria.
 
-The instructor brief contained Zoom meeting links and passcodes. They are omitted on purpose.
+## Skills Demonstrated
+
+Drafting IT general controls and an IT application control for a stated audit area, labelling proposals that are not approved, and writing down why a draft policy cannot support a test of operating effectiveness.

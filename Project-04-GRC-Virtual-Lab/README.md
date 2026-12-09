@@ -1,55 +1,36 @@
-# Project 5 — Group 4 GRC virtual lab
+# Group GRC virtual lab
 
-Portfolio project 04. Original course label: Maxim Nyansa Week 4, security management, risk and governance, 26–30 October 2026, and YesYouCan Project 5, Group 4.
+Portfolio project 04. Original course label: Maxim Nyansa Week 4 and YesYouCan CyberSecure Project 5, Group 4, October 2026.
 
-**Team project.** This is Group 4, Project 5. It is not YesYouCan Project 4 (Exchange Server 2019 and Cisco ASA 5516-X, individual). James Ackah-Blay contributed as a member of Group 4. The report is written as "we". It does not name individual authors or divide sections by person, so this page does not assign findings to him alone and does not list classmates.
+## Overview
 
-File date: 30 October 2026, the Friday of Week 4 (security management, risk and governance, 26–30 October 2026). The report does not name the training provider. It is filed here because the subject matches that week.
+Group 4’s report, titled “Project 5 – Group GRC Virtual Lab Work (Group 4)”, is a 70-page assessment of three demonstration datasets in the GRC Practice Lab. The file properties name the author as Group 4. James Ackah-Blay is a member of that group. The report is written as “we” and does not name individual authors or divide sections by person, so this page does not assign any finding to him.
 
-Full document: [project-5-group-4-grc-virtual-lab.pdf](project-5-group-4-grc-virtual-lab.pdf) (70 pages)
+The report says the results are demonstration findings, not independent audits of real organisations. CloudPay, MediChart, and the enterprise portfolio (described in the coursework as SaaSCo) are the three demonstrations.
 
-## Context
+## Objective
 
-Group 4 loaded three demonstration datasets in the GRC Practice Lab and configured risk appetite, key risk indicators, business impact analysis, the risk register, risk treatment, and cloud risk scenarios.
+The report lists eight objectives: document risk appetite, configure key risk indicators, run a business impact analysis, assess a risk register on likelihood and impact, write treatment plans using the four treatment strategies, assess cloud risk on AWS, Azure, Google Cloud, and multi-cloud, see how those pieces support decisions, and note what still needs improvement.
 
-The report states that the results are demonstration findings from the lab, not independent audits of real organisations. The three datasets are:
+## Approach
 
-1. **CloudPay** — a fictional New York fintech with about 120 employees, digital payments, and stated obligations that include PCI DSS, SOC 2, ISO 27001, and GDPR.
-2. **MediChart** — a fictional healthcare SaaS provider handling patient information, with HIPAA in view.
-3. **SaaSCo** — an enterprise GRC portfolio spanning several risk categories and cloud environments.
+For each dataset the group loaded the demo, reviewed what was already there, added appetite statements, KRIs, risks, treatments, and cloud scenarios, and read the dashboards. They also wrote a business impact analysis for three CloudPay processes. The report says the assessment uses the information displayed in the lab and the configurations entered during the exercise.
 
-## Role
+## Key Findings
 
-Contributing member of Group 4. The published report is the group's joint product.
+Comparative figures stated in section 5 of the report:
 
-## Frameworks and methods
-
-Used in the lab and discussed in the report:
-
-- Risk appetite statements, including averse, cautious, moderate, open, and hungry positions, and whether statements were board-approved.
-- Key risk indicators, marked Healthy, Warning, or Breached.
-- Business impact analysis using recovery time objective (RTO), recovery point objective (RPO), and maximum tolerable period of disruption (MTPD).
-- A risk register scored by likelihood and impact.
-- Four treatment strategies: mitigate, accept, avoid, and transfer. The comparison counts plans as Completed, In Progress, or Planned.
-- Cloud risk scenarios for AWS, Azure, Google Cloud Platform, and multi-cloud setups inside the same lab.
-
-ISO 27001 appears as one of CloudPay's stated compliance obligations in the demonstration data. The report does not present an ISO 27001 audit.
-
-## Deliverables and findings
-
-The group's comparison tables report:
-
-| | CloudPay | MediChart | Enterprise portfolio |
+| Metric | CloudPay | MediChart | Enterprise portfolio |
 | --- | --- | --- | --- |
-| Risk appetite statements | 8 (5 board-approved) | 9 (all 9 board-approved) | 21 |
-| KRIs | 7 (3 Healthy, 3 Warning, 1 Breached) | 8 (3 Healthy, 4 Warning, 1 Breached) | 21 (18 Healthy, 1 Warning, 2 Breached) |
-| Risks in the register | 15 (1 Critical, 8 High, 6 Medium, 0 Low) | 16 (1 Critical, 6 High, 8 Medium, 1 Low) | 21 |
-| Treatment plans | 9 (0 completed, 0%) | 10 (1 completed, 10%) | 21 (0 completed, 0%) |
-| Cloud scenarios | 12 (3 Critical, 7 High) | 12 (4 Critical, 5 High, 3 Medium) | 21 (all High or Critical) |
+| Risk appetite statements | 8 (5 board-approved) | 9 (all board-approved) | 21 (approval not specified) |
+| KRIs (healthy / warning / breached) | 7 (3 / 3 / 1) | 8 (3 / 4 / 1) | 21 (18 / 1 / 2) |
+| Risks | 15: 1 Critical, 8 High, 6 Medium, 0 Low | 16: 1 Critical, 6 High, 8 Medium, 1 Low | 21, all Open; 20 recorded as High or Medium (95.2 percent) |
+| Treatment plans | 9: 0 complete, 4 in progress, 5 planned (0 percent) | 10: 1 complete, 6 in progress, 3 planned (10 percent) | 21: 0 complete, 12 in progress, 9 planned (0 percent) |
+| Cloud scenarios | 12: 3 Critical, 7 High, 2 Medium, 1 mitigated | 12: 4 Critical, 5 High, 3 Medium, 3 mitigated | 21, all High or Critical, 0 mitigated |
 
-The executive summary gives the same treatment picture for CloudPay: nine plans, none completed. It also records a CloudPay ransomware risk scored 20 out of 25, and a KRI for two critical vulnerabilities still unremediated after seven days.
+CloudPay’s highest stated risk is ransomware at 20 out of 25. The KRI dashboard showed two critical vulnerabilities unremediated beyond seven days. MediChart’s most significant stated concern is cloud backup failure that would stop recovery of the electronic health record platform inside the required recovery time; that treatment was still Planned.
 
-CloudPay business impact analysis, as entered by the group:
+The CloudPay business impact analysis in the report:
 
 | Process | Criticality | RTO | RPO | MTPD |
 | --- | --- | --- | --- | --- |
@@ -57,10 +38,26 @@ CloudPay business impact analysis, as entered by the group:
 | Merchant Portal and Customer Access | High | 4 hours | 2 hours | 12 hours |
 | Corporate Communication and Collaboration | Medium | 4 hours | 4 hours | 20 hours |
 
-The group calculated the gap between RTO and MTPD as 3 hours, 8 hours, and 16 hours for those three processes. They also noted that an operational appetite statement quoted a 15-minute RPO while Payment Processing was recorded with a one-hour RPO, and that the two figures needed to be reconciled.
+Payment Processing dependencies named in the report are AWS, Stripe, the Cardholder Data Vault, and the Fraud Detection ML Pipeline. The report says a one-hour RTO should line up with operational appetite, and that a successful backup report is not the same as a tested restore.
 
-The closing observation in the report is that appetite statements, KRIs, and treatment plans were documented while completion stayed at 0% for CloudPay and the enterprise portfolio, and 10% for MediChart.
+The conclusion in the report is that documentation of appetite, risks, and treatments did not by itself reduce exposure, because completion stayed at 0 percent for CloudPay and the enterprise portfolio and at 10 percent for MediChart.
 
-## Skills demonstrated
+## Recommendations
 
-Joint GRC lab work: risk appetite, KRIs, business impact analysis, risk registers, treatment plans, and cloud risk scenarios on demonstration data. This is a team training exercise, not a claim of cloud administration or audit experience in a live organisation.
+Section 8 of the report recommends:
+
+- Consolidate overlapping appetite statements, approve the ones still pending, and give each statement a measurable tolerance.
+- Add KRIs for payment availability, vendor risk, privacy, and backup performance; review breached indicators; name an owner; and set an escalation path for Warning and Breached.
+- Align recovery objectives with appetite, test restores, and assess third-party recovery.
+- Give every risk an owner, separate inherent from residual risk, and reassess when controls change.
+- Put deadlines and evidence on Critical and High treatments, and reassess residual risk after implementation.
+- Apply least privilege and MFA, block public storage, centralise cloud logging, and use a common baseline across providers.
+- Report risks above appetite, breached KRIs, overdue treatments, continuity readiness, and cloud exposure to management.
+
+## Files
+
+- [project-5-group-4-grc-virtual-lab.pdf](project-5-group-4-grc-virtual-lab.pdf) — Group 4’s 70-page lab report covering CloudPay, MediChart, and the enterprise portfolio, including the comparison tables and the CloudPay business impact analysis.
+
+## Skills Demonstrated
+
+Working a GRC platform across appetite, indicators, a business impact analysis, a register, treatments, and cloud scenarios, and comparing three demonstrations on the same measures, including treatment completion.
