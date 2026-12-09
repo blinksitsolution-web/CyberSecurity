@@ -4,7 +4,7 @@ Portfolio project 10. Original course label: none. This is individual portfolio 
 
 ## Overview
 
-James Ackah-Blay wrote a small Python package that runs fifteen synthetic control checks and stores the result as hashed JSON. Thirteen checks call AWS APIs through a boto3 session the caller supplies. Two read a GitHub branch-protection document. The command-line entry point builds a synthetic account with moto. It does not read ambient cloud credentials and it does not call GitHub.
+I wrote a small Python package that runs fifteen synthetic control checks and stores the result as hashed JSON. Thirteen checks call AWS APIs through a boto3 session the caller supplies. Two read a GitHub branch-protection document. The command-line entry point builds a synthetic account with moto. It does not read ambient cloud credentials and it does not call GitHub.
 
 The pass rules and the framework labels come from [crosswalk.yaml](../Project-09-Control-Crosswalk/crosswalk.yaml). Each check is mapped there to Act 843 section 28, an ISO/IEC 27001:2022 Annex A control, and a 2017 Trust Services Criterion.
 

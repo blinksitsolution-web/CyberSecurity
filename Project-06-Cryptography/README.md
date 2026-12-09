@@ -4,9 +4,9 @@ Portfolio project 06. Original course label: Maxim Nyansa Week 7, cryptography, 
 
 ## Overview
 
-James Ackah-Blay’s cryptography work in this folder is two pieces. One is a seven-page written answer on encryption, HTTPS, and messaging. The other is a local programming assignment: a Caesar breaker, an ECB byte-at-a-time exercise against a local oracle, and the tests and trainee guide that go with them.
+My cryptography work in this folder is two pieces. One is a seven-page written answer on encryption, HTTPS, and messaging. The other is a local programming assignment: a Caesar breaker, an ECB byte-at-a-time exercise against a local oracle, and the tests and trainee guide that go with them.
 
-He is named as the author of the written PDF and as the trainee on the assignment. Neither piece is a test of a live system.
+I am named as the author of the written PDF and as the trainee on the assignment. Neither piece is a test of a live system.
 
 ## Objective
 
@@ -52,4 +52,4 @@ The assignment’s own limits, which the answers already state:
 
 ## Skills Demonstrated
 
-Explaining symmetric and asymmetric keys, certificate checks, and an HTTPS request path in his own words, and demonstrating a Caesar brute force and a local ECB byte-at-a-time recovery with tests.
+Explaining symmetric and asymmetric keys, certificate checks, and an HTTPS request path in my own words, and demonstrating a Caesar brute force and a local ECB byte-at-a-time recovery with tests.

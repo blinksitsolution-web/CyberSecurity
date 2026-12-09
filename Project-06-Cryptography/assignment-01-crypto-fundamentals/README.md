@@ -4,7 +4,7 @@ Portfolio project 06, programming assignment. Original course label: Maxim Nyans
 
 ## Overview
 
-James Ackah-Blay’s assignment recovers a Caesar ciphertext and demonstrates an ECB byte-at-a-time attack against a local oracle. The trainee named on the guide is James Ackah Blay, Aiyinasi. The guide is dated 16 November 2026.
+My assignment recovers a Caesar ciphertext and demonstrates an ECB byte-at-a-time attack against a local oracle. The guide names me as the trainee and records Aiyinasi. The guide is dated 16 November 2026.
 
 The work is a study exercise. It is not a claim that a live system was broken.
 

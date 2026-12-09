@@ -1,6 +1,6 @@
 # Practical IT audit: draft policies
 
-Portfolio project 08. Original course label: YesYouCan CyberSecure Project 6, the group internship simulation. The brief is a group project. The two policies below are filed as James Ackah-Blay’s draft capstone. They are not a group submission, and management approval is not recorded.
+Portfolio project 08. Original course label: YesYouCan CyberSecure Project 6, the group internship simulation. The brief is a group project. The two policies below are filed as my draft capstone. They are not a group submission, and management approval is not recorded.
 
 ## Overview
 

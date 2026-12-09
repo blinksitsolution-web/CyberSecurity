@@ -4,7 +4,7 @@ Portfolio project 05. Original course label: YesYouCan CyberSecure Project 4 (in
 
 ## Overview
 
-James Ackah-Blay prepared a 58-page initial Tier 3 risk assessment, dated 2 November 2026, of two systems at Trinity Valley Health Partners (TVHP). The report states that TVHP is a fictional regional healthcare provider in Dallas, Texas, and a HIPAA covered entity. He is the only assessor named in the team table. Risk-owner names in the register are roles in the assumed organisation, not named people.
+I prepared a 58-page initial Tier 3 risk assessment, dated 2 November 2026, of two systems at Trinity Valley Health Partners (TVHP). The report states that TVHP is a fictional regional healthcare provider in Dallas, Texas, and a HIPAA covered entity. I am the only assessor named in the team table. Risk-owner names in the register are roles in the assumed organisation, not named people.
 
 The report says it is a desk assessment. It combines vendor and government sources with an assumed configuration. No technical testing was performed. Controls marked assumed must be verified before the residual ratings are accepted. The next review date on the cover is February 2027.
 

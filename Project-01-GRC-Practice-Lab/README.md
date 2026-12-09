@@ -4,7 +4,7 @@ Portfolio project 01. Original course label: Maxim Nyansa Week 1, GRC fundamenta
 
 ## Overview
 
-James Ackah-Blay wrote a six-page lab note on 8 October 2026 after using the GRC Practice Lab. The file properties name him as the author. The PDF contains two overlapping write-ups of the same exercise. This page states the figures once.
+I wrote a six-page lab note on 8 October 2026 after using the GRC Practice Lab. The file properties name me as the author. The PDF contains two overlapping write-ups of the same exercise. This page states the figures once.
 
 The note is an individual coursework write-up. It is not an assessment of a named organisation.
 
@@ -14,7 +14,7 @@ Record what the lab dashboard showed for risks, controls, treatments, and the co
 
 ## Approach
 
-He read the dashboard counts and the lifecycle view, then wrote up the six displayed controls, their stages, owners, review dates, and maturity scores. NIST Cybersecurity Framework 2.0 is named as an example of a framework a control can be mapped to. The note does not present a completed mapping.
+I read the dashboard counts and the lifecycle view, then wrote up the six displayed controls, their stages, owners, review dates, and maturity scores. NIST Cybersecurity Framework 2.0 is named as an example of a framework a control can be mapped to. The note does not present a completed mapping.
 
 ## Key Findings
 

@@ -4,13 +4,13 @@ Portfolio project 02. Original course label: Maxim Nyansa Week 2, TCP/IP network
 
 ## Overview
 
-James Ackah-Blay’s Week 2 Friday review, 16 October 2026, is three labs in Cisco Packet Tracer, Wireshark, and command-line network utilities. Adepa Logistics is the fictional training network used in the lab.
+My Week 2 Friday review, 16 October 2026, is three labs in Cisco Packet Tracer, Wireshark, and command-line network utilities. Adepa Logistics is the fictional training network used in the lab.
 
 This folder contains the lab notes only. Packet Tracer files, captures, command output, and the health-check report are not here, so this page does not quote packet counts or command results.
 
 ## Objective
 
-Build and check a small routed network, restrict the warehouse zone with an extended access list, diagnose injected faults, and read ARP, DNS, ICMP, TCP, and TLS on his own interface.
+Build and check a small routed network, restrict the warehouse zone with an extended access list, diagnose injected faults, and read ARP, DNS, ICMP, TCP, and TLS on my own interface.
 
 ## Approach
 
@@ -27,12 +27,12 @@ Static addresses in the plan: PC-WH1 `192.168.50.70`, PC-WH2 `192.168.50.71`, SR
 
 The Admin DHCP pool is named ADMIN. Addresses `192.168.50.1` through `192.168.50.10` are excluded. The pool is network `192.168.50.0` `255.255.255.192`, default router `192.168.50.1`, DNS server `192.168.50.200`, and it hands out addresses from `.11` upward. PC-Admin1 and PC-Admin2 take an address from that pool.
 
-He completed the lab on his own machine and in Packet Tracer, capturing only his own interface. A later pair exercise swaps a faulty copy with a classmate. No classmate is named in these notes.
+I completed the lab on my own machine and in Packet Tracer, capturing only my own interface. A later pair exercise swaps a faulty copy with a classmate. No classmate is named in these notes.
 
 Tools named in the notes:
 
 - Cisco Packet Tracer, for the router, switches, PCs, server, DHCP, DNS, HTTP, the access list, and Simulation mode.
-- Wireshark, for a capture of his own traffic and for display filters, capture filters, and conversation statistics.
+- Wireshark, for a capture of my own traffic and for display filters, capture filters, and conversation statistics.
 - Windows PowerShell and Linux command-line utilities for the local interface, ARP, routing, connection, and DNS tables, plus the lab’s read-only network health-check script.
 
 ## Key Findings
@@ -47,7 +47,7 @@ Checks named for the finished network: `ping` and `tracert` between zones, a bro
 
 **Troubleshooting.** A second Packet Tracer file is saved and three faults are injected from the lab menu, then swapped. Diagnosis follows six steps: identify the symptom, establish the scope, test connectivity, isolate the cause, correct and verify, and document. Which faults were injected, and the log of tests, are not in this repository.
 
-**Wireshark.** Captures stay on his own interface. Protocols examined on the core path:
+**Wireshark.** Captures stay on my own interface. Protocols examined on the core path:
 
 - ARP: request to the broadcast MAC, reply unicast, compared with the local ARP table.
 - DNS: name lookup, A and AAAA records, TTL, and UDP port 53.
