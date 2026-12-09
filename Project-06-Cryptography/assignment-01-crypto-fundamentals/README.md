@@ -28,11 +28,19 @@ python3 -m pytest
 - The ECB command `--secret SECRETS` is expected to report `secret_length=7`, `recovered=b'SECRETS'`, and `match=True`.
 - Six tests pass on that behaviour.
 
-The trainee PDF still says `cd week-07-cryptography/assignment-01-crypto-fundamentals`. The path in this repository is `Project-06-Cryptography/assignment-01-crypto-fundamentals`. The PDF was not regenerated. Its screenshot lines are blank until a terminal capture is pasted in.
+The trainee guide still says `cd week-07-cryptography/assignment-01-crypto-fundamentals`. The path in this repository is `Project-06-Cryptography/assignment-01-crypto-fundamentals`. I have not regenerated that guide. Its screenshot lines are blank until I paste a terminal capture.
 
 ## Recommendations
 
-The answers already set the limits: do not paste a published AES key into the exercise, and do not point the ECB script at a real host.
+I do not paste a published AES key into the exercise, and I do not point the ECB script at a real host.
+
+## Challenges and Limitations
+
+The guide’s `cd` path is stale. I run the tests from the current folder instead. Blank screenshot lines mean I have not attached my own terminal capture yet.
+
+## Lessons Learned
+
+Shift 4 winning by 47.51 against a next-best score of 12.04 is why a scored brute force is enough for this ciphertext. The ECB recovery only counts because the oracle is local and the tests lock the result.
 
 ## Files
 

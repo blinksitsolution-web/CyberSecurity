@@ -1,6 +1,6 @@
 # James Ackah-Blay
 
-GRC and IT audit portfolio. The work maps SOC 2, ISO/IEC 27001:2022, and Ghana's Data Protection Act, 2012 (Act 843) to controls, reviews evidence, and sets out what a company should fix before an audit.
+GRC and IT audit portfolio. I map SOC 2, ISO/IEC 27001:2022, and Ghana's Data Protection Act, 2012 (Act 843) to controls, review evidence, and set out what a company should fix before an audit.
 
 I am based in Aiyinasi, Ghana. This repository holds my submitted coursework from two courses that are still in progress, plus three portfolio pieces I wrote for GRC specialist practice. Group work is labelled as group work. Trinity Valley Health Partners, CloudPay, MediChart, SaaSCo, Adepa Logistics, YESYOUCAN's Adverse Platform, and SikaStack Ltd are training scenarios.
 
@@ -14,11 +14,11 @@ I am based in Aiyinasi, Ghana. This repository holds my submitted coursework fro
 
 ## Projects
 
-Folders are numbered in course order. Maxim Nyansa weeks follow the bootcamp calendar. YesYouCan Project 4 sits at its November 2026 date. The capstone and the three later portfolio pieces close the list. Each project README keeps the original course name and uses the same sections: Overview, Objective, Approach, Key Findings, Recommendations, Files, and Skills Demonstrated. The summary in the table is what the file in that folder actually records.
+Folders are numbered in course order. Maxim Nyansa weeks follow the bootcamp calendar. YesYouCan Project 4 sits at its November 2026 date. The capstone and the three later portfolio pieces close the list. Each project README keeps the original course name. I wrote them as lab notes: what I did, what I observed, and what I would change. Project 01 uses the lab sections for that exercise. Group 4 work stays in the first person plural.
 
 YesYouCan Project 4 is portfolio project 05. YesYouCan Project 5, Group 4, is portfolio project 04. They are different assignments.
 
-| No. | Title | What the file records | Type | Key deliverable |
+| No. | Title | What I did | Type | Key deliverable |
 | --- | --- | --- | --- | --- |
 | 01 | [GRC practice lab](Project-01-GRC-Practice-Lab/) | Dashboard counts of 12 risks, 35 controls, 4 treatments, and 6 lifecycle rows. Maturity average of those six scores is 1.67/5. NIST CSF 2.0 is named as a mapping example. | Individual. Maxim Nyansa Week 1 | [Write-up](Project-01-GRC-Practice-Lab/grc-practice-lab-control-register-mapping-and-lifecycle.pdf) |
 | 02 | [Network lab](Project-02-Network-Lab/) | Lab notes for a Packet Tracer, Wireshark, and command-line session on the fictional Adepa Logistics network. Packet files are not in the folder. EXIN topics 1.1 and 1.2 are practice only. | Individual. Maxim Nyansa Week 2 | [Lab notes](Project-02-Network-Lab/) |
@@ -34,13 +34,13 @@ YesYouCan Project 4 is portfolio project 05. YesYouCan Project 5, Group 4, is po
 
 ## Competencies
 
-The pieces above are the work of a GRC specialist at a compliance-automation practice: turn a framework or a statute into a control, review the evidence, and advise before an audit.
+In these projects I turn a framework or a statute into a control, review the evidence, and advise before an audit.
 
 - **SOC 2.** 2017 Trust Services Criteria are the SOC 2 column of the [crosswalk](Project-09-Control-Crosswalk/act843-iso27001-soc2.md) and of each automated check.
 - **ISO/IEC 27001:2022.** Annex A identifiers sit on the same rows, including the draft capstone controls.
 - **Ghana Act 843.** Key duties are cited by section, with the security duty at section 28 and purpose awareness at section 23. Section numbers still need a Gazette check before customer use.
 - **Control mapping.** One YAML file is the source for the markdown table, the CSV extracts, and the checks.
-- **Evidence review.** Each check writes JSON with a UTC timestamp and a SHA-256 hash. The Project 6 note states why a draft policy is not yet an audit criterion.
+- **Evidence review.** Each check writes JSON with a UTC timestamp and a SHA-256 hash. In Project 08 I set out why a draft policy is not yet an audit criterion.
 - **Audit readiness.** Project 11 is a gap assessment, an evidence request list, a test of design and a test of operating effectiveness, and a customer-style memo. The company is fictional, and the memo is not an audit opinion.
 - **Compliance automation.** Project 10 runs fifteen AWS and GitHub checks against a synthetic account. Tests use moto and do not need cloud credentials.
 
@@ -50,7 +50,7 @@ GRC Practice Lab, Cisco Packet Tracer, Wireshark, Python, pytest, boto3, moto, G
 
 ## Certifications and training
 
-Recorded here as already stated, and not re-checked for this revision:
+I list these as already stated, and I have not re-checked them for this revision:
 
 - AWS Certified Solutions Architect – Associate
 - AWS Certified Cloud Practitioner

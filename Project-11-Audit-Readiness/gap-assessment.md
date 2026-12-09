@@ -25,7 +25,7 @@ The buyer conversation assumed here is a first security review, not a SOC 2 exam
 | 17 | Change control | s.28; ISO A.8.32; CC8.1 | `sikastack/billing` has no branch protection in the synthetic GitHub input. | Open | Protection that blocks force-push and deletion, and at least one approving review. |
 | 18 | Processors | Act 843 s.29, s.30; SOC 2 CC9.2, P6.4 | No processor contract in the scenario. A payment or hosting provider is likely. | Open | A written contract covering confidentiality, security, and breach notice back to SikaStack. |
 | 19 | Breach notice | Act 843 s.31; SOC 2 P6.6, CC7.4 | No procedure. Assumption. | Open | A procedure to notify the Commission and the data subject as soon as reasonably practicable. The Act text that was read does not set 72 hours. |
-| 20 | Data-subject access | Act 843 s.32, s.33, s.35; SOC 2 P5.1 | No procedure. Assumption. | Open | Identity check, a record of requests, and a 40-day outer limit only after James confirms s.35(10) against the Gazette. |
+| 20 | Data-subject access | Act 843 s.32, s.33, s.35; SOC 2 P5.1 | No procedure. Assumption. | Open | Identity check, a record of requests, and a 40-day outer limit only after I confirm s.35(10) against the Gazette. |
 | 21 | Quality of invoice data | Act 843 s.26; SOC 2 P7.1, PI1.3 | Not assessed. Invoicing can be personal data. | Open | A correction path. This is not a commission-engine audit. |
 | 22 | SOC 2 or ISO certificate | Buyer question | None. Assumption, and none should be claimed. | Not a gap in the sense of a failed audit | A readiness plan. An attestation is a separate engagement with a practitioner. |
 

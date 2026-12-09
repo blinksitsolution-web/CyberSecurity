@@ -1,7 +1,7 @@
 # Week 7 assignment — cryptography fundamentals
 
 **Source:** Maxim Nyansa cybersecurity bootcamp, Week 7 assignment, received 16 November 2026.  
-**Trainee:** James Ackah Blay.
+**Trainee:** I completed this assignment.
 
 The questions below are the assignment as set. Worked answers are in `ANSWERS.md`. The steps to reproduce them are in `STEP-BY-STEP.md`.
 
