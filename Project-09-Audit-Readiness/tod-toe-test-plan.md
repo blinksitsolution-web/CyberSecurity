@@ -6,11 +6,11 @@ Part A is the Project 6 training audit. The procedures follow the brief. The con
 
 Part B is the SikaStack exercise. The procedure is the automated check. The "result of the rehearsal" is the synthetic JSON. That is a walkthrough of the procedure, not a test of a customer.
 
-A control passes design when the stated design, if it operates, meets the criterion. It passes operating effectiveness only when evidence shows it operated across the period, for a complete population or a stated sample. A single screenshot can support design. It does not, by itself, support operating effectiveness. Project 6 states that limit, and YYC-ACP-001 section 10 repeats it.
+A control passes design when the stated design, if it operates, meets the criterion. It passes operating effectiveness only when evidence shows it operated across the period, for a complete population or a stated sample. A single screenshot can support design. It does not, by itself, support operating effectiveness. The practical IT audit states that limit, and YYC-ACP-001 section 10 repeats it.
 
-## Part A — Project 6 controls (not executed)
+## Part A — YesYouCan Project 6 controls (not executed)
 
-Training systems: Microsoft 365 and the YESYOUCAN Adverse Platform. Criteria: the draft policies, which are not effective. See the [policy gap assessment](../Project-08-Practical-IT-Audit/policy-gap-assessment.md). Until approval, a design test can only say whether the draft would address the risk. It cannot say the organisation complied with its policy.
+Training systems: Microsoft 365 and the YESYOUCAN Adverse Platform. Criteria: the draft policies, which are not effective. See the [policy gap assessment](../Project-07-Practical-IT-Audit/policy-gap-assessment.md). Until approval, a design test can only say whether the draft would address the risk. It cannot say the organisation complied with its policy.
 
 | Control | Objective | Type and frequency | Test of design | Test of operating effectiveness | Population and exception | Conclusion |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -25,7 +25,7 @@ Sampling is not specified here because no population was produced. A later worki
 
 ## Part B — SikaStack automated checks (rehearsed on synthetic data)
 
-Fictional company. The procedure is the same shape: design is the pass rule in the YAML; operating effectiveness would be the check result across the period, with the JSON hashed. The rehearsal ran once, on a simulator, on 9 December 2026. One run is not a period.
+Fictional company. The procedure is the same shape: design is the pass rule in [automated-checks.csv](../Project-08-Control-Crosswalk/automated-checks.csv); operating effectiveness would be the check result across the period. The rehearsal ran once, on a simulator, on 9 December 2026. One run is not a period. The JSON file is not stored in this repository.
 
 | Check | Design (the pass rule) | Rehearsal result | What an operating-effectiveness test would still need | Conclusion on SikaStack |
 | --- | --- | --- | --- | --- |
@@ -45,4 +45,4 @@ Fictional company. The procedure is the same shape: design is the pass rule in t
 | github.branch.protection | Protection present; force-push and deletion blocked | Fail | Protection settings, and a sample of merges | Not tested. |
 | github.branch.required_reviews | At least one approving review | Fail | Pull requests in the period | Not tested. |
 
-Evidence of the rehearsal: [sikastack-scenario-evidence.json](../Project-10-Compliance-as-Code/examples/sikastack-scenario-evidence.json). Recompute `bundle_sha256` before relying on a copy. The method is in [evidence.py](../Project-10-Compliance-as-Code/compliance_checks/evidence.py).
+The rehearsal result recorded in this pack is 14 failures and 1 pass. The evidence file and the checker are not in this repository. The pass rules are in [automated-checks.csv](../Project-08-Control-Crosswalk/automated-checks.csv).

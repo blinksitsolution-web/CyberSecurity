@@ -1,12 +1,12 @@
 # Audit readiness for a fictional company
 
-Portfolio project 11. Original course label: none. This is a fictional training scenario I wrote for the portfolio. SikaStack Ltd is not a client.
+Portfolio project 09. Original course label: none. This is a fictional training scenario I wrote for the portfolio. SikaStack Ltd is not a client.
 
 ## Overview
 
 I wrote a pre-audit pack for SikaStack Ltd, a company that exists only in this exercise. The pack is a gap assessment, an evidence request list, a test of design and a test of operating effectiveness, and a memo to the fictional directors. I wrote the scenario. I am not engaged by the company.
 
-Nothing in the pack was observed in a customer account. Technical gaps are the synthetic `gaps` profile from [Project 10](../Project-10-Compliance-as-Code/). Microsoft 365, Entra ID, and a live audit are out of scope.
+Nothing in the pack was observed in a customer account. The technical gaps below are the rehearsal I recorded for this scenario: 14 failures and 1 pass across the 15 check descriptions. The checker and the evidence file are not in this repository. The pass rules that remain are in [automated-checks.csv](../Project-08-Control-Crosswalk/automated-checks.csv). Microsoft 365, Entra ID, and a live audit are out of scope.
 
 ## Objective
 
@@ -14,7 +14,7 @@ Show what I would put in front of a buyer who wants comfort on security and on A
 
 ## Approach
 
-I wrote the company facts down as assumptions so the pack has a subject. I rehearsed the fifteen checks once, on 9 December 2026, against moto. The memo, the gap table, and the test plan all use that rehearsal and say it is not a customer result. Framework labels come from the [crosswalk](../Project-09-Control-Crosswalk/).
+I wrote the company facts down as assumptions so the pack has a subject. I rehearsed the fifteen checks once, on 9 December 2026, against moto. The memo, the gap table, and the test plan all use that rehearsal and say it is not a customer result. Framework labels come from the [crosswalk CSVs](../Project-08-Control-Crosswalk/). The checker and the JSON evidence are not stored here.
 
 The memo is addressed to the fictional directors. “You” in that memo is the company. Where I refer to myself, I use “I”.
 
@@ -48,7 +48,7 @@ I can rehearse the checks again against a synthetic account. I cannot connect th
 
 ## Challenges and Limitations
 
-There is no customer account. The 14 failures are the simulator. Every evidence request is still “not requested”. A design test of the Project 6 controls stops where the policies are still draft.
+There is no customer account. The 14 failures are the simulator. Every evidence request is still “not requested”. A design test of the YesYouCan Project 6 controls stops where the policies are still draft.
 
 ## Lessons Learned
 
@@ -62,5 +62,5 @@ Separating an assumption from an observation, asking for evidence that would sho
 
 - [gap-assessment.md](gap-assessment.md) — 22 rows: registration and privacy duties, the fifteen synthetic check results, and the buyer’s question about a SOC 2 or ISO certificate.
 - [evidence-request-list.md](evidence-request-list.md) — seventeen requests, each marked not requested, with the role that would own it.
-- [tod-toe-test-plan.md](tod-toe-test-plan.md) — design and operating-effectiveness procedures for the six Project 6 controls and the fifteen checks. Conclusions are blank or “not tested”.
+- [tod-toe-test-plan.md](tod-toe-test-plan.md) — design and operating-effectiveness procedures for the six YesYouCan Project 6 controls and the fifteen check descriptions. Conclusions are blank or “not tested”.
 - [advisory-memo.md](advisory-memo.md) — my memo to the fictional directors: what not to claim, what to close, and what to send a buyer. “You” in that memo is the company.

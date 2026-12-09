@@ -24,7 +24,7 @@ When you apply, section 47 asks for a general description of your security measu
 
 ## The security gaps I would close first
 
-Section 28 requires reasonable technical and organisational measures, a look at foreseeable risk, and regular checks that the safeguards work. The rehearsal of fifteen checks, file [sikastack-scenario-evidence.json](../Project-10-Compliance-as-Code/examples/sikastack-scenario-evidence.json), failed 14 and passed 1. The pass is "no root access keys", and it only means the simulator reported that field as zero. Ignore it until you export the real account summary.
+Section 28 requires reasonable technical and organisational measures, a look at foreseeable risk, and regular checks that the safeguards work. The rehearsal of fifteen checks failed 14 and passed 1. The pass is "no root access keys", and it only means the simulator reported that field as zero. Ignore it until you export the real account summary. The checker and the evidence file are not in this repository. The pass rules are in [automated-checks.csv](../Project-08-Control-Crosswalk/automated-checks.csv).
 
 Close these in the real account, if the scenario is the true position:
 
@@ -37,7 +37,7 @@ Close these in the real account, if the scenario is the true position:
 7. Remove SSH from `0.0.0.0/0`.
 8. Protect `main` on `sikastack/billing`: no force-push, no deletion, and at least one approving review.
 
-Each of those checks is mapped in [crosswalk.yaml](../Project-09-Control-Crosswalk/crosswalk.yaml) to section 28, an Annex A control, and a 2017 Trust Services Criterion. The mapping says what the check is for. It does not mean the company meets the whole of section 28.
+Each of those checks is mapped in [automated-checks.csv](../Project-08-Control-Crosswalk/automated-checks.csv) to section 28, an Annex A control, and a 2017 Trust Services Criterion. The mapping says what the check is for. It does not mean the company meets the whole of section 28.
 
 ## Breach notice and access requests need a procedure, not a tool
 
@@ -49,7 +49,7 @@ Section 58 allows you to appoint a data protection supervisor. It is written as 
 
 ## What I would send the buyer this month
 
-Send the registration status in plain words, the privacy notice, the processor list, and a one-page control table with three columns: control, evidence, gap. Where the evidence is a configuration export, include the time and a SHA-256 hash, which is the habit the check module uses. Do not send a screenshot and call it operating effectiveness for a year. Draft policy YYC-ACP-001, from a separate training audit, makes the same point, and the [test plan](tod-toe-test-plan.md) keeps design and operating effectiveness apart.
+Send the registration status in plain words, the privacy notice, the processor list, and a one-page control table with three columns: control, evidence, gap. Where the evidence is a configuration export, include the time and a SHA-256 hash. Do not send a screenshot and call it operating effectiveness for a year. Draft policy YYC-ACP-001, from a separate training audit, makes the same point, and the [test plan](tod-toe-test-plan.md) keeps design and operating effectiveness apart.
 
 I can rehearse the checks again against a synthetic account. I cannot connect them to a real account from this portfolio, and I have not done so.
 

@@ -1,58 +1,124 @@
-# CIS benchmark risk register (Group 4)
+# CIS Benchmark Risk Register – Windows 11 Security Assessment
 
-Portfolio project 03. Original course label: Maxim Nyansa Week 3, security controls and CIS benchmarks, 19–23 October 2026.
+Portfolio project 03. Original course label: Maxim Nyansa Week 3, security controls and CIS benchmarks, 19–23 October 2026. Group 4 is the team context for that course assessment.
 
-## Overview
+## 1. Project Overview
 
-Our group turned the top 20 failed recommendations from a CIS-CAT Pro Assessor run into a risk register for one Windows 11 host. I am a member of Group 4. The Assessor column says Group 4 on every row. The workbook does not say which rows I wrote, so I do not assign any row to myself.
+I led a Windows 11 security assessment for one host, MaximSvr001, and turned the highest-priority CIS benchmark failures into a risk register. This page is my individual portfolio record of that work.
 
-We took the source as CIS-CAT Pro Assessor v4.67.0, host MaximSvr001, CIS Microsoft Windows 11 Enterprise Benchmark v5.1.0, profile Level 1 plus BitLocker, run Wednesday 21 October 2026 at 12:36:58. The score we recorded is 84/416 (20 percent): 84 pass, 332 fail, and 2 manual. This workbook is the top 20 only. It is not the full set of 416 recommendations, and we did not put the HTML assessment evidence in the folder.
+The source I reviewed is CIS-CAT Pro Assessor v4.67.0, host MaximSvr001, CIS Microsoft Windows 11 Enterprise Benchmark v5.1.0, profile Level 1 + BitLocker, run Wednesday 21 October 2026 at 12:36:58. The score is 84/416 (20 percent): 84 passed, 332 failed, and 2 manual. The 84 passed results and the 332 failed results are the 416 scored items. The 2 manual results sit outside that total. The workbook covers the top 20 failed recommendations only. It is not the full set of 416 recommendations, and the HTML assessment evidence is not in this folder.
 
-## Objective
+## 2. My Role and Responsibilities
 
-Turn the highest-priority failed benchmark items into a risk register with likelihood, impact, a score, a current-control statement, a recommendation, a priority, and a CIS Controls v8 label.
+I led the project. I reviewed the CIS-CAT Pro Assessor results, and I developed and structured the risk register. I applied a risk-scoring methodology based on likelihood multiplied by impact, each on a five-point scale.
 
-## Approach
+As Team Lead, I coordinated the project activities and ensured the deliverable was properly structured. As Team Lead, I maintained the original Group 4 identification in the assessment workbook while documenting this project in my individual portfolio. The Assessor column says Group 4 on every row.
 
-We scored overall exposure as likelihood times impact, each from 1 to 5. On the Scale sheet the bands and treatment windows are Critical 20–25 within 7 days, High 10–16 within 30 days, Medium 5–9 within 90 days, and Low 1–4 in the next baseline cycle or by formal acceptance. Those windows sit on the scale. The register rows do not carry a due date.
+## 3. Project Objectives
 
-Configured values sit in the collapsed Assessment Evidence of the HTML report and are not printed in the export, so we recorded Actual as FAIL (not at the recommended state). The scale also refers to Core and Adjacent ownership sheets. Those sheets are not in this workbook. We kept two sheets: Risk Register - Top 20, and Scale & Legend.
+Turn the highest-priority failed benchmark items into a risk register with likelihood, impact, a score, a current-control statement, a recommendation, a priority, a category, and a CIS Controls v8 label.
 
-## Key Findings
+## 4. Tools and Technologies
+
+- CIS-CAT Pro Assessor v4.67.0, the report I reviewed for MaximSvr001.
+- CIS Microsoft Windows 11 Enterprise Benchmark v5.1.0, profile Level 1 + BitLocker.
+- The assessment workbook, with two sheets: Risk Register - Top 20, and Scale & Legend.
+
+## 5. Assessment Methodology
+
+Reviewing the assessor output meant reading a FAIL against the recommended value, not against a quoted configured setting. Configured values sit in the collapsed Assessment Evidence of the HTML report and are not printed in the export, so Actual is recorded as FAIL (not at the recommended state).
+
+The scale sheet refers to Core and Adjacent ownership sheets. Those sheets are not in this workbook. I kept the two sheets that are.
+
+## 6. Risk Scoring and Prioritisation
+
+Likelihood and impact each run from 1 to 5. Overall exposure is the product of the two. On the Scale sheet the bands and treatment windows are:
+
+| Score | Band | Treatment window |
+| --- | --- | --- |
+| 20–25 | Critical | Remediate within 7 days; board-level visibility |
+| 10–16 | High | Remediate within 30 days |
+| 5–9 | Medium | Remediate within 90 days via baseline GPO |
+| 1–4 | Low | Remediate in the next baseline cycle, or formally accept |
+
+Those windows sit on the scale. The register rows do not carry a due date. Priorities on the rows run from TOP 5 #1 through TOP 5 #5, with supporting rows marked as such, and three further rows marked HIGH - next priority.
+
+## 7. Key Findings
 
 All 20 rows are FAIL. Eleven score 20 (Critical, likelihood 4, impact 5). Eight score 16 (High, likelihood 4, impact 4). One scores 15 (High, likelihood 3, impact 5). No row is below High.
 
-The eleven Critical items, all priority TOP 5:
+The host line records no IP address. The score of 84/416 belongs to the full run, not to these 20 rows alone.
 
-- Firewall state On for Domain, Private, and Public (CIS 9.1.1, 9.2.1, 9.3.1), and inbound connections set to Block for the same three profiles (CIS 9.1.2, 9.2.2, 9.3.2). Priority TOP 5 #1. Windows Defender Firewall profile settings are not enforced by Group Policy.
-- Credential Guard enabled with UEFI lock (CIS 18.9.5.5), WDigest Authentication disabled (CIS 18.4.7), Virtualization Based Security enabled (CIS 18.9.5.1), and LSASS as a protected process with UEFI lock (CIS 18.9.27.2). Priority TOP 5 #2.
-- UAC restrictions on local accounts for network logons enabled (CIS 18.4.1). Priority TOP 5 #3.
+CIS Controls v8 labels come from the report column. Three privilege-elevation rows, CIS 18.4.1, 2.3.17.1, and 2.3.17.2, are marked Not Explicitly Mapped. The other seventeen rows carry a v8 control name.
 
-High items:
+## 8. Critical Risk Findings
 
-- Admin Approval Mode for the built-in Administrator (CIS 2.3.17.1) and the elevation prompt for administrators (CIS 2.3.17.2), both score 16, TOP 5 #3 supporting.
-- Deny write access to removable drives not protected by BitLocker (CIS 18.10.10.3.14), AutoRun default behaviour (CIS 18.10.8.2), and AutoPlay off for all drives (CIS 18.10.8.3), all score 16, TOP 5 #4.
-- BitLocker operating-system drive recovery method (CIS 18.10.10.2.3), score 15, TOP 5 #5. No BitLocker Group Policy is defined for this drive type.
-- Machine inactivity limit of 900 seconds or fewer and not zero (CIS 2.3.7.3), Mark of the Web on files copied from insecure sources (CIS 18.10.29.2), and SmartScreen set to warn and prevent bypass (CIS 18.10.77.2.1), all score 16 and marked HIGH, next priority.
+Eleven rows score 20. The treatment window on the scale for a Critical score is 7 days. None of these changes is recorded as applied.
 
-The host line records no IP address.
+| CIS ID | Risk | Score | Priority | Category | Treatment window |
+| --- | --- | --- | --- | --- | --- |
+| 9.1.1 | Windows Firewall: Domain: Firewall state set to On (recommended) | 20 (4×5) | TOP 5 - #1 | Host-based firewall (CIS Safeguard 4.4/4.5) | 7 days |
+| 9.2.1 | Windows Firewall: Private: Firewall state set to On (recommended) | 20 (4×5) | TOP 5 - #1 | Host-based firewall (CIS Safeguard 4.4/4.5) | 7 days |
+| 9.3.1 | Windows Firewall: Public: Firewall state set to On (recommended) | 20 (4×5) | TOP 5 - #1 | Host-based firewall (CIS Safeguard 4.4/4.5) | 7 days |
+| 9.1.2 | Windows Firewall: Domain: Inbound connections set to Block (default) | 20 (4×5) | TOP 5 - #1 (supporting) | Host-based firewall (CIS Safeguard 4.4/4.5) | 7 days |
+| 9.2.2 | Windows Firewall: Private: Inbound connections set to Block (default) | 20 (4×5) | TOP 5 - #1 (supporting) | Host-based firewall (CIS Safeguard 4.4/4.5) | 7 days |
+| 9.3.2 | Windows Firewall: Public: Inbound connections set to Block (default) | 20 (4×5) | TOP 5 - #1 (supporting) | Host-based firewall (CIS Safeguard 4.4/4.5) | 7 days |
+| 18.9.5.5 | Credential Guard enabled with UEFI lock | 20 (4×5) | TOP 5 - #2 | Credential & kernel integrity protection (VBS / Credential Guard / LSA / WDigest / ELAM) | 7 days |
+| 18.4.7 | WDigest Authentication disabled | 20 (4×5) | TOP 5 - #2 (supporting) | Credential & kernel integrity protection (VBS / Credential Guard / LSA / WDigest / ELAM) | 7 days |
+| 18.9.5.1 | Virtualization Based Security enabled | 20 (4×5) | TOP 5 - #2 (supporting) | Credential & kernel integrity protection (VBS / Credential Guard / LSA / WDigest / ELAM) | 7 days |
+| 18.9.27.2 | LSASS configured to run as a protected process, enabled with UEFI lock | 20 (4×5) | TOP 5 - #2 (supporting) | Credential & kernel integrity protection (VBS / Credential Guard / LSA / WDigest / ELAM) | 7 days |
+| 18.4.1 | UAC restrictions applied to local accounts on network logons | 20 (4×5) | TOP 5 - #3 | Privilege elevation control (UAC / installer elevation) | 7 days |
 
-## Recommendations
+The firewall current-control note is the same on those six rows: Windows Defender Firewall profile settings are not enforced by Group Policy.
 
-Each row carries the CIS recommended value and the Group Policy path. On our scale, Critical items are remediated within 7 days with board-level visibility, and High items within 30 days. We have not recorded that any of those changes were applied.
+## 9. High Risk Findings
 
-## Challenges and Limitations
+Nine rows are High. Eight score 16. One, the BitLocker operating-system drive recovery method, scores 15. The treatment window on the scale for a High score is 30 days. None of these changes is recorded as applied.
 
-We could score what CIS-CAT marked FAIL. We could not read the configured value, because that sits in the HTML evidence we did not file. Actual is therefore FAIL, not a quoted setting. The top 20 is not the other 396 recommendations, and the score of 84/416 belongs to the full run, not to these 20 rows alone.
+| CIS ID | Risk | Score | Priority | Category | Treatment window |
+| --- | --- | --- | --- | --- | --- |
+| 2.3.17.1 | Admin Approval Mode for the built-in Administrator account enabled | 16 (4×4) | TOP 5 - #3 (supporting) | Privilege elevation control (UAC / installer elevation) | 30 days |
+| 2.3.17.2 | Elevation prompt for administrators set to prompt for consent on the secure desktop, or higher | 16 (4×4) | TOP 5 - #3 (supporting) | Privilege elevation control (UAC / installer elevation) | 30 days |
+| 18.10.10.3.14 | Deny write access to removable drives not protected by BitLocker | 16 (4×4) | TOP 5 - #4 | Data-at-rest encryption - BitLocker | 30 days |
+| 18.10.8.2 | AutoRun default behaviour set to do not execute any autorun commands | 16 (4×4) | TOP 5 - #4 (supporting) | Removable media, peripherals & DMA | 30 days |
+| 18.10.8.3 | AutoPlay turned off for all drives | 16 (4×4) | TOP 5 - #4 (supporting) | Removable media, peripherals & DMA | 30 days |
+| 18.10.10.2.3 | BitLocker-protected operating system drives: recovery method enabled | 15 (3×5) | TOP 5 - #5 | Data-at-rest encryption - BitLocker | 30 days |
+| 2.3.7.3 | Machine inactivity limit of 900 seconds or fewer, and not zero | 16 (4×4) | HIGH - next priority | Session lock & physical-access protection | 30 days |
+| 18.10.29.2 | Mark of the Web still applied to files copied from insecure sources (the setting that would suppress it is Disabled) | 16 (4×4) | HIGH - next priority | Exploit mitigation & OS hardening | 30 days |
+| 18.10.77.2.1 | Windows Defender SmartScreen set to warn and prevent bypass | 16 (4×4) | HIGH - next priority | Malware, phishing & untrusted-app defence | 30 days |
 
-## Lessons Learned
+The BitLocker recovery row notes that no BitLocker Group Policy is defined for this drive type, that all 39 BitLocker recommendations failed, and that the export does not show whether any volume is actually encrypted.
 
-This exercise helped our group see that a benchmark fail is not yet a risk statement. Likelihood, impact, and a treatment window turn the fail into something a manager can schedule. Leaving the Assessor column as Group 4 is the honest record when the sheet does not split the work.
+## 10. Recommended Remediation
 
-## Skills Demonstrated
+Each row carries the CIS recommended value and the Group Policy path. Critical items are to be remediated within 7 days, with board-level visibility, and High items within 30 days. I have not recorded that any of those changes were applied.
 
-Reading a CIS-CAT score, scoring failed benchmark items as likelihood times impact, grouping them into treatment priorities, and leaving the assessor as the group when the file does not split the work.
+The firewall rows point at a dedicated workstation-firewall GPO and a check with `Get-NetFirewallProfile`. The BitLocker recovery row points at the operating-system drive recovery policy, then `manage-bde -status`, and recovery passwords in AD DS or Entra ID. Those steps are recommendations in the workbook. They are not a record of work completed on MaximSvr001.
 
-## Project Files
+## 11. Challenges and Limitations
 
-- [group-4-cis-cat-top-20-risk-register.xlsx](group-4-cis-cat-top-20-risk-register.xlsx) — our top 20 failed recommendations for MaximSvr001, plus the likelihood, impact, and treatment scale. The CIS-CAT HTML or full export is not in this folder.
+Scoring was possible for what CIS-CAT marked FAIL. The configured value was not available, because it sits in the HTML evidence that is not in this folder. Actual is therefore FAIL, not a quoted setting. The top 20 is not the other failed recommendations, and the score of 84/416 belongs to the full run, not to these 20 rows alone. The scale mentions Core and Adjacent sheets that are not in the workbook.
+
+## 12. Lessons Learned
+
+Translating a CIS failure into an actionable risk meant writing the asset, the missing setting, the threat, and the loss on the same row. A FAIL by itself does not tell a manager what to schedule.
+
+Likelihood and impact, each on a five-point scale, kept a severe but less likely item distinct from a severe and likely one. That is why the BitLocker recovery row scores 15 (3×5) and stays High, while the firewall rows score 20 (4×5) and sit at Critical.
+
+Prioritisation then put a treatment window on the band: 7 days for Critical and 30 days for High. The TOP 5 labels and the three HIGH - next priority rows are how I ordered work inside those windows.
+
+Mapping to CIS Controls v8 was a column I took from the report, not a second assessment. Where the report says Not Explicitly Mapped, I left that label in place rather than inventing a control number.
+
+Using CIS benchmarks to evaluate Windows configuration showed a repeatable way to compare one host with a published Level 1 + BitLocker profile. The benchmark states the recommended value. It does not, in this export, show the value that was configured.
+
+Evidence collection and validation stopped at the assessor summary and the top-20 register. Without the HTML evidence I cannot confirm the configured value, and I do not treat FAIL as a quoted setting.
+
+Leading and documenting a practical GRC exercise meant keeping the register structured, the scale explicit, and the Group 4 identification on the workbook while writing this portfolio page as my own record.
+
+## 13. Skills Demonstrated
+
+Leading the assessment, reviewing a CIS-CAT score, structuring a register, scoring failed benchmark items as likelihood times impact, prioritising treatment windows, recording CIS Controls v8 labels from the report, and documenting what the evidence does not show.
+
+## 14. Project Files
+
+- [group-4-cis-cat-top-20-risk-register.xlsx](group-4-cis-cat-top-20-risk-register.xlsx) — the top 20 failed recommendations for MaximSvr001, plus the likelihood, impact, and treatment scale. The Assessor column is Group 4. The CIS-CAT HTML or full export is not in this folder.

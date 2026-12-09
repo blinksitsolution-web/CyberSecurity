@@ -1,6 +1,6 @@
 # AI use, governance, and security policy
 
-Portfolio project 07. Original course label: Maxim Nyansa Week 11, AI governance. Effective date on the cover: 10 October 2026.
+Portfolio project 06. Original course label: Maxim Nyansa Week 11, AI governance. Effective date on the cover: 10 October 2026.
 
 ## Overview
 

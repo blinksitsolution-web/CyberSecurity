@@ -1,6 +1,12 @@
-"""Relative links in markdown files point at files or directories that exist."""
+#!/usr/bin/env python3
+"""Fail if a relative markdown link points at a missing file or anchor.
+
+Uses the Python standard library only, so CI can run it without the packages
+this portfolio used to install.
+"""
 
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -14,7 +20,7 @@ def _slug(heading: str) -> str:
     return text.strip("-")
 
 
-def test_markdown_links_resolve():
+def missing_links() -> list[str]:
     missing = []
     for path in ROOT.rglob("*.md"):
         if any(part.startswith(".") for part in path.relative_to(ROOT).parts):
@@ -36,4 +42,17 @@ def test_markdown_links_resolve():
             resolved = (path.parent / path_part).resolve()
             if not resolved.exists():
                 missing.append(f"{path}: missing {target}")
-    assert missing == []
+    return missing
+
+
+def main() -> int:
+    missing = missing_links()
+    if missing:
+        print("\n".join(missing), file=sys.stderr)
+        return 1
+    print(f"Relative markdown links resolve under {ROOT}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

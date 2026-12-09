@@ -4,7 +4,7 @@ Training scenario. Nothing on this list has been requested from a person, and no
 
 Period, if a real review were opened: the twelve months before the review date, or the life of the control if it is younger than that. Owners below are roles in the fictional company.
 
-Hashing: if a file is later collected, store it unchanged and record SHA-256, the collection time in UTC, the source system, and the person who exported it. The compliance module already does that for its own JSON. A screenshot is a point in time. It does not show that a control operated across the period. That limit is also written into draft policy YYC-ACP-001 section 10.
+Hashing: if a file is later collected, store it unchanged and record SHA-256, the collection time in UTC, the source system, and the person who exported it. A screenshot is a point in time. It does not show that a control operated across the period. That limit is also written into draft policy YYC-ACP-001 section 10.
 
 | Ref | Request | Shows | Owner role | Sensitivity |
 | --- | --- | --- | --- | --- |
@@ -26,6 +26,6 @@ Hashing: if a file is later collected, store it unchanged and record SHA-256, th
 | E-16 | Branch protection on the default branch of `sikastack/billing` | CC8.1, ISO A.8.32 | Engineering | Medium |
 | E-17 | A sample change: pull request, review, and merge, for one release in the period | CC8.1 test of operating effectiveness | Engineering | Medium |
 
-Do not send passwords, secret keys, payment numbers, or full customer extracts. Redact personal data in samples. If item E-08 is produced by the portfolio module rather than by the company's own account, label it synthetic, as the files in [examples](../Project-10-Compliance-as-Code/examples/) already are.
+Do not send passwords, secret keys, payment numbers, or full customer extracts. Redact personal data in samples. If item E-08 is produced by a checker rather than by the company's own account, label it synthetic. This repository does not include that checker or a sample export.
 
-Project 6 uses the same evidence habit for a different system. Its access-control policy asks for requests, approvals, MFA configuration, role reviews, and session settings, and it warns that a screenshot is not period evidence. See [YYC-ACP-001](../Project-08-Practical-IT-Audit/policies/YYC-ACP-001-access-control-policy.md).
+The practical IT audit uses the same evidence habit for a different system. Its access-control policy asks for requests, approvals, MFA configuration, role reviews, and session settings, and it warns that a screenshot is not period evidence. See [YYC-ACP-001](../Project-07-Practical-IT-Audit/policies/YYC-ACP-001-access-control-policy.md).

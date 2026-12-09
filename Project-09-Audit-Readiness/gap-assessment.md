@@ -31,4 +31,4 @@ The buyer conversation assumed here is a first security review, not a SOC 2 exam
 
 The synthetic evidence file records 14 failures and 1 pass across the 15 automated checks. That count belongs to the simulator. It is repeated here so the memo and the file stay consistent. It is not a measure of SikaStack Ltd, which does not exist.
 
-Crosswalk rows: [act843-iso27001-soc2.md](../Project-09-Control-Crosswalk/act843-iso27001-soc2.md).
+Crosswalk rows: [obligations.csv](../Project-08-Control-Crosswalk/obligations.csv) and [automated-checks.csv](../Project-08-Control-Crosswalk/automated-checks.csv).

@@ -64,7 +64,7 @@ The brief says the IT audit team uses the approved and effective policies. Both 
 - Annex 3 of the finance policy is unfilled.
 - The controlled-document notice says the text does not establish historical audit criteria and is not evidence that a control operates.
 
-A test of design can ask whether a future approved policy would address the risk. A test of operating effectiveness cannot conclude against a policy that is not effective. The [test-plan template](../Project-11-Audit-Readiness/tod-toe-test-plan.md) leaves those conclusions blank for that reason.
+A test of design can ask whether a future approved policy would address the risk. A test of operating effectiveness cannot conclude against a policy that is not effective. The [test-plan template](../Project-09-Audit-Readiness/tod-toe-test-plan.md) leaves those conclusions blank for that reason.
 
 ## What this folder does not contain
 

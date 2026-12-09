@@ -1,6 +1,6 @@
 # Practical IT audit: draft policies
 
-Portfolio project 08. Original course label: YesYouCan CyberSecure Project 6, the group internship simulation. The brief is a group project. I filed the two policies below as my draft capstone. They are not a group submission, and I have no record of management approval.
+Portfolio project 07. Original course label: YesYouCan CyberSecure Project 6, the group internship simulation. The brief is a group project. I filed the two policies below as my draft capstone. They are not a group submission, and I have no record of management approval.
 
 ## Overview
 
@@ -43,7 +43,7 @@ Finance gaps:
 - The independent-calculation examples are illustrations.
 - Exception fields are defined. No exception log is included.
 
-The automated password check in Project 10 uses a different baseline (14 characters) for a synthetic AWS account. That number is not the 12-character proposal in Annex 2, and Annex 2 is not approved.
+The password-policy row in [automated-checks.csv](../Project-08-Control-Crosswalk/automated-checks.csv) asks for at least 14 characters on an AWS account. That number is not the 12-character proposal in Annex 2, and Annex 2 is not approved.
 
 ## Recommendations
 
