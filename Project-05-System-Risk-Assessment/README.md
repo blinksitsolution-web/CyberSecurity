@@ -61,10 +61,12 @@ This exercise helped me understand why a planned residual and a lab heatmap must
 
 Keeping the lab score and the NIST qualitative level side by side also stopped me from calling a 12 both High and Moderate without saying which scale I meant.
 
-## Files
-
-- [project-4-exchange-and-cisco-asa-risk-assessment.pdf](project-4-exchange-and-cisco-asa-risk-assessment.pdf) — my 58-page assessment of Exchange 2019 and the ASA 5516-X, including both executive summaries, the twenty risk statements, and the GRC Practice Lab screenshots in Appendix IV.
-
 ## Skills Demonstrated
 
 A NIST SP 800-30 Tier 3 desk assessment, a 5 by 5 score kept separate from the NIST qualitative level, treatment dates with a stated residual, and a clear line between a planned residual and a lab heatmap that still shows no treatments.
+
+## Project Files
+
+[![Exchange and Cisco ASA risk assessment – page 1 preview](assets/project-4-exchange-and-cisco-asa-risk-assessment-preview.png)](project-4-exchange-and-cisco-asa-risk-assessment.pdf)
+
+[📄 View the full PDF](project-4-exchange-and-cisco-asa-risk-assessment.pdf) — my 58-page assessment of Exchange 2019 and the ASA 5516-X, including both executive summaries, the twenty risk statements, and the GRC Practice Lab screenshots in Appendix IV.

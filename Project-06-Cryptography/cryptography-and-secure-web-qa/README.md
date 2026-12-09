@@ -34,10 +34,12 @@ Questions 1 and 3 are images. I do not describe them, because the extracted text
 
 This exercise helped me put a shared-key exchange and a public-key exchange next to each other in one scenario, and then follow one HTTPS address from the URL bar to the rendered page.
 
-## Files
-
-- [cryptography-and-secure-web-qa.pdf](cryptography-and-secure-web-qa.pdf) — my seven-page answer file. Questions 1 and 3 are images and are not described on this page.
-
 ## Skills Demonstrated
 
 Writing a plain explanation of shared-key and public-key encryption, of what a browser does with an HTTPS URL, and of end-to-end messaging as the Signal Protocol describes it.
+
+## Project Files
+
+[![Cryptography and secure web Q&A – page 1 preview](assets/cryptography-and-secure-web-qa-preview.png)](cryptography-and-secure-web-qa.pdf)
+
+[📄 View the full PDF](cryptography-and-secure-web-qa.pdf) — my seven-page answer file. Questions 1 and 3 are images and are not described on this page.

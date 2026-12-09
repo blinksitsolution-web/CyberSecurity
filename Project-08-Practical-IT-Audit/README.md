@@ -62,14 +62,22 @@ I can show that the draft text covers the brief’s topic list. I cannot show th
 
 This exercise helped me understand why a policy at version 0.9 with “Approve / revise” still on the annex is not an audit criterion. Coverage of a topic is not the same as an effective date.
 
-## Files
-
-- [policies/YYC-ACP-001-access-control-policy.md](policies/YYC-ACP-001-access-control-policy.md) — my draft access-control policy, version 0.9, not effective. The markdown follows the PDF.
-- [policies/YYC-ACP-001-access-control-policy.pdf](policies/YYC-ACP-001-access-control-policy.pdf) — the same draft as a six-page PDF.
-- [policies/YYC-FIN-002-financial-application-controls-policy.md](policies/YYC-FIN-002-financial-application-controls-policy.md) — my draft commission and fee policy, version 0.9, not effective. Annex 1 figures are illustrative.
-- [policies/YYC-FIN-002-financial-application-controls-policy.pdf](policies/YYC-FIN-002-financial-application-controls-policy.pdf) — the same draft as a six-page PDF.
-- [policy-gap-assessment.md](policy-gap-assessment.md) — my topic-by-topic comparison of the drafts with the brief, and why they are not yet audit criteria.
-
 ## Skills Demonstrated
 
 Drafting IT general controls and an IT application control for a stated audit area, labelling proposals that are not approved, and writing down why a draft policy cannot support a test of operating effectiveness.
+
+## Project Files
+
+- [policies/YYC-ACP-001-access-control-policy.md](policies/YYC-ACP-001-access-control-policy.md) — my draft access-control policy, version 0.9, not effective. The markdown follows the PDF.
+
+[![YYC-ACP-001 access control policy – page 1 preview](assets/YYC-ACP-001-access-control-policy-preview.png)](policies/YYC-ACP-001-access-control-policy.pdf)
+
+[📄 View the full PDF](policies/YYC-ACP-001-access-control-policy.pdf) — the same draft as a six-page PDF.
+
+- [policies/YYC-FIN-002-financial-application-controls-policy.md](policies/YYC-FIN-002-financial-application-controls-policy.md) — my draft commission and fee policy, version 0.9, not effective. Annex 1 figures are illustrative.
+
+[![YYC-FIN-002 financial application controls policy – page 1 preview](assets/YYC-FIN-002-financial-application-controls-policy-preview.png)](policies/YYC-FIN-002-financial-application-controls-policy.pdf)
+
+[📄 View the full PDF](policies/YYC-FIN-002-financial-application-controls-policy.pdf) — the same draft as a six-page PDF.
+
+- [policy-gap-assessment.md](policy-gap-assessment.md) — my topic-by-topic comparison of the drafts with the brief, and why they are not yet audit criteria.

@@ -73,13 +73,13 @@ This exercise helped me separate a pass rule from a result. Fourteen failures in
 
 The package does not recommend changes to a real account. The gap profile is the input to the [SikaStack memo](../Project-11-Audit-Readiness/advisory-memo.md), which lists what would be closed in a real account if that scenario were the true position. A pass on the illustration profile, including the overlaid root-MFA field, is not evidence from an AWS account.
 
-## Files
+## Skills Demonstrated
+
+Stating a pass rule before looking at a result, separating a simulator pass from a customer result, hashing the evidence, and refusing an output path that leaves the working directory.
+
+## Project Files
 
 - [compliance_checks/](compliance_checks/) — the fifteen checks, the synthetic profiles, the evidence hashing, and the command-line entry point.
 - [examples/sikastack-scenario-evidence.json](examples/sikastack-scenario-evidence.json) — the committed rehearsal of the gap profile. The account number in the file is the simulator’s account.
 - [tests/](tests/) — moto tests for the pass and fail paths, the path confinement of `--output`, and a fake HTTP handler for the GitHub checks, including a 404 for “no branch protection”.
 - [../.github/workflows/lint-and-test.yml](../.github/workflows/lint-and-test.yml) — installs the hashed pins and runs Ruff and pytest. No secret is required.
-
-## Skills Demonstrated
-
-Stating a pass rule before looking at a result, separating a simulator pass from a customer result, hashing the evidence, and refusing an output path that leaves the working directory.
