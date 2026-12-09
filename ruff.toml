@@ -1,6 +1,6 @@
 line-length = 120
 target-version = "py312"
-src = ["compliance-as-code", "framework-crosswalk", "tests"]
+src = ["Project-10-Compliance-as-Code", "Project-09-Control-Crosswalk", "tests"]
 
 [lint]
 select = ["E", "F", "I"]
