@@ -2,4 +2,4 @@
 
 Database models, data integrity, access control, and injection awareness.
 
-Project in progress – will be added.
+No deliverable from this week is in the repository.

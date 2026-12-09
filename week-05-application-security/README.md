@@ -2,4 +2,4 @@
 
 The software development life cycle, insecure input, cross-site scripting, and insecure configuration.
 
-Project in progress – will be added.
+No deliverable from this week is in the repository.

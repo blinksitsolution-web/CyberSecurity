@@ -1,0 +1,487 @@
+{
+  "schema": "grc-portfolio.evidence.v1",
+  "generated_at": "2026-12-09T15:35:22Z",
+  "generator": "compliance_checks 0.1.0",
+  "scope": {
+    "mode": "synthetic-gaps",
+    "account": "synthetic",
+    "disclaimer": "Synthetic account built to match the SikaStack Ltd training scenario. Not a customer account. A pass on root access keys only means the simulator reported AccountAccessKeysPresent as 0.",
+    "github_repository": "sikastack/billing",
+    "github_branch": "main"
+  },
+  "checks": [
+    {
+      "check_id": "aws.iam.root_mfa",
+      "title": "Root account MFA is enabled",
+      "result": "fail",
+      "statement": "Account summary reports root MFA as not enabled.",
+      "evaluated_at": "2026-12-09T15:35:22Z",
+      "observation": {
+        "AccountMFAEnabled": 0
+      },
+      "observation_sha256": "0a43005584de6a0c8b297504f7312ecf07654fb3fb2e9f0423aa46c5012ea783",
+      "mapping": {
+        "act843": [
+          "ACT843-S28"
+        ],
+        "iso27001_2022": [
+          "A.5.17",
+          "A.8.5",
+          "A.8.2"
+        ],
+        "soc2_2017_tsc": [
+          "CC6.1"
+        ],
+        "related_policy_controls": [
+          "YYC-ACP-001-M365-ITGC-02",
+          "YYC-ACP-001-ADV-ITGC-01"
+        ]
+      }
+    },
+    {
+      "check_id": "aws.iam.root_access_keys",
+      "title": "Root account has no access keys",
+      "result": "pass",
+      "statement": "Account summary reports no root access keys.",
+      "evaluated_at": "2026-12-09T15:35:22Z",
+      "observation": {
+        "AccountAccessKeysPresent": 0
+      },
+      "observation_sha256": "6b6f0f33d69bd86fc65f1886cf1b5f0d6b1072d1b08eb301dd41482faa42ea31",
+      "mapping": {
+        "act843": [
+          "ACT843-S28"
+        ],
+        "iso27001_2022": [
+          "A.5.17",
+          "A.8.2"
+        ],
+        "soc2_2017_tsc": [
+          "CC6.1"
+        ],
+        "related_policy_controls": [
+          "YYC-ACP-001-M365-ITGC-03"
+        ]
+      }
+    },
+    {
+      "check_id": "aws.iam.password_policy",
+      "title": "IAM account password policy meets the stated baseline",
+      "result": "fail",
+      "statement": "No IAM account password policy is set.",
+      "evaluated_at": "2026-12-09T15:35:22Z",
+      "observation": {
+        "password_policy": null
+      },
+      "observation_sha256": "2329d8dbd29e091f4a2c835fe27a4a36f3c36e725be5b808daa56a0cafd3b4b8",
+      "mapping": {
+        "act843": [
+          "ACT843-S28"
+        ],
+        "iso27001_2022": [
+          "A.5.17",
+          "A.8.5"
+        ],
+        "soc2_2017_tsc": [
+          "CC6.1"
+        ],
+        "related_policy_controls": [
+          "YYC-ACP-001-ADV-ITGC-01"
+        ]
+      }
+    },
+    {
+      "check_id": "aws.iam.console_user_mfa",
+      "title": "IAM users with a console password have MFA",
+      "result": "fail",
+      "statement": "Console users without MFA: finance-admin.",
+      "evaluated_at": "2026-12-09T15:35:22Z",
+      "observation": {
+        "users": [
+          {
+            "user_name": "finance-admin",
+            "console_password": true,
+            "mfa_devices": 0
+          },
+          {
+            "user_name": "deploy",
+            "console_password": false,
+            "mfa_devices": 0
+          }
+        ],
+        "console_users_without_mfa": [
+          "finance-admin"
+        ]
+      },
+      "observation_sha256": "442ce960a9a67b00811ba9b55330cab44fddb2d6634a4952c7aeddee46282358",
+      "mapping": {
+        "act843": [
+          "ACT843-S28"
+        ],
+        "iso27001_2022": [
+          "A.8.5",
+          "A.5.16"
+        ],
+        "soc2_2017_tsc": [
+          "CC6.1"
+        ],
+        "related_policy_controls": [
+          "YYC-ACP-001-M365-ITGC-02",
+          "YYC-ACP-001-ADV-ITGC-01"
+        ]
+      }
+    },
+    {
+      "check_id": "aws.iam.access_key_age",
+      "title": "Active IAM access keys are within the maximum age",
+      "result": "fail",
+      "statement": "1 active access key(s) are older than 90 days.",
+      "evaluated_at": "2026-12-09T15:35:22Z",
+      "observation": {
+        "as_of": "2026-12-09T15:35:22Z",
+        "max_age_days": 90,
+        "keys": [
+          {
+            "user_name": "deploy",
+            "access_key_id_last4": "WPAS",
+            "status": "Active",
+            "create_date": "2026-08-11T15:35:22Z",
+            "age_days": 119
+          }
+        ],
+        "stale_active_keys": [
+          {
+            "user_name": "deploy",
+            "access_key_id_last4": "WPAS",
+            "status": "Active",
+            "create_date": "2026-08-11T15:35:22Z",
+            "age_days": 119
+          }
+        ]
+      },
+      "observation_sha256": "64a091e2a603e17f615b45f0054167db70cbe971e7f7a995c76e17cf29b11ebd",
+      "mapping": {
+        "act843": [
+          "ACT843-S28"
+        ],
+        "iso27001_2022": [
+          "A.5.17",
+          "A.8.5"
+        ],
+        "soc2_2017_tsc": [
+          "CC6.1"
+        ],
+        "related_policy_controls": [
+          "YYC-ACP-001-S4"
+        ]
+      }
+    },
+    {
+      "check_id": "aws.iam.no_direct_administrator_access",
+      "title": "IAM users are not granted AdministratorAccess directly or through a group",
+      "result": "fail",
+      "statement": "AdministratorAccess is attached to one or more IAM users.",
+      "evaluated_at": "2026-12-09T15:35:22Z",
+      "observation": {
+        "matches": [
+          {
+            "user_name": "finance-admin",
+            "via": "user",
+            "policy_arn": "arn:aws:iam::123456789012:policy/AdministratorAccess"
+          }
+        ],
+        "limit": "Looks for the policy named AdministratorAccess. It does not read other policy documents for equivalent actions."
+      },
+      "observation_sha256": "b24ece7ad1610babde67da7b62e0174f8d4329d79db6c1e4722c0521ad51fea3",
+      "mapping": {
+        "act843": [
+          "ACT843-S28"
+        ],
+        "iso27001_2022": [
+          "A.8.2",
+          "A.5.15",
+          "A.5.18"
+        ],
+        "soc2_2017_tsc": [
+          "CC6.3"
+        ],
+        "related_policy_controls": [
+          "YYC-ACP-001-M365-ITGC-03",
+          "YYC-ACP-001-ADV-ITGC-02"
+        ]
+      }
+    },
+    {
+      "check_id": "aws.s3.account_public_access_block",
+      "title": "S3 account-level Block Public Access is fully enabled",
+      "result": "fail",
+      "statement": "No S3 account-level Block Public Access configuration is set.",
+      "evaluated_at": "2026-12-09T15:35:22Z",
+      "observation": {
+        "configuration": null
+      },
+      "observation_sha256": "f0b2513c771cd7bea531f7823a3a6e191e8b344b702e994da594fb7f5fc40ddd",
+      "mapping": {
+        "act843": [
+          "ACT843-S28"
+        ],
+        "iso27001_2022": [
+          "A.5.15",
+          "A.8.3",
+          "A.8.12"
+        ],
+        "soc2_2017_tsc": [
+          "CC6.1",
+          "CC6.6",
+          "C1.1"
+        ],
+        "related_policy_controls": [
+          "YYC-ACP-001-S4"
+        ]
+      }
+    },
+    {
+      "check_id": "aws.s3.bucket_public_access_block",
+      "title": "Every S3 bucket has Block Public Access fully enabled",
+      "result": "fail",
+      "statement": "Buckets without a complete Block Public Access configuration: sikastack-invoices.",
+      "evaluated_at": "2026-12-09T15:35:22Z",
+      "observation": {
+        "buckets": [
+          {
+            "bucket": "sikastack-invoices",
+            "complete": false
+          }
+        ],
+        "failures": [
+          "sikastack-invoices"
+        ]
+      },
+      "observation_sha256": "b880344571ea1d72571c41e62745fd90e08c49c115aec59b68cb917b68f03449",
+      "mapping": {
+        "act843": [
+          "ACT843-S28"
+        ],
+        "iso27001_2022": [
+          "A.5.15",
+          "A.8.3"
+        ],
+        "soc2_2017_tsc": [
+          "CC6.1",
+          "CC6.6"
+        ],
+        "related_policy_controls": [
+          "YYC-ACP-001-S4"
+        ]
+      }
+    },
+    {
+      "check_id": "aws.s3.default_encryption",
+      "title": "Every S3 bucket has default encryption",
+      "result": "fail",
+      "statement": "Buckets without default AES256 or aws:kms encryption: sikastack-invoices.",
+      "evaluated_at": "2026-12-09T15:35:22Z",
+      "observation": {
+        "buckets": [
+          {
+            "bucket": "sikastack-invoices",
+            "algorithm": null
+          }
+        ],
+        "failures": [
+          "sikastack-invoices"
+        ]
+      },
+      "observation_sha256": "80c300ea14f9591c5ab43763b4d343b5eb25320a31f31a728a307e643fdebd9e",
+      "mapping": {
+        "act843": [
+          "ACT843-S28"
+        ],
+        "iso27001_2022": [
+          "A.8.24"
+        ],
+        "soc2_2017_tsc": [
+          "CC6.1",
+          "C1.1"
+        ],
+        "related_policy_controls": [
+          "YYC-ACP-001-S10"
+        ]
+      }
+    },
+    {
+      "check_id": "aws.cloudtrail.multi_region_logging",
+      "title": "A multi-region CloudTrail is logging",
+      "result": "fail",
+      "statement": "No multi-region CloudTrail that includes global service events is logging.",
+      "evaluated_at": "2026-12-09T15:35:22Z",
+      "observation": {
+        "trails": []
+      },
+      "observation_sha256": "b84531ba9ad29ba518af2295c5db469b77c2186d15a70bf67d931d6a9eb9c427",
+      "mapping": {
+        "act843": [
+          "ACT843-S28"
+        ],
+        "iso27001_2022": [
+          "A.8.15",
+          "A.8.16",
+          "A.5.28"
+        ],
+        "soc2_2017_tsc": [
+          "CC7.2",
+          "CC4.1"
+        ],
+        "related_policy_controls": [
+          "YYC-ACP-001-S10"
+        ]
+      }
+    },
+    {
+      "check_id": "aws.cloudtrail.log_file_validation",
+      "title": "Logging CloudTrail trails validate log files",
+      "result": "fail",
+      "statement": "No CloudTrail is logging, so log-file validation cannot be shown.",
+      "evaluated_at": "2026-12-09T15:35:22Z",
+      "observation": {
+        "trails": [],
+        "logging_without_validation": []
+      },
+      "observation_sha256": "92f7f4cfa1a96dd300a59b75a4fa70d650a4f10fb4292f9af12f1223d8ff23f2",
+      "mapping": {
+        "act843": [
+          "ACT843-S28"
+        ],
+        "iso27001_2022": [
+          "A.8.15",
+          "A.5.28"
+        ],
+        "soc2_2017_tsc": [
+          "CC7.2"
+        ],
+        "related_policy_controls": [
+          "YYC-ACP-001-S10"
+        ]
+      }
+    },
+    {
+      "check_id": "aws.ec2.no_unrestricted_ssh",
+      "title": "No security group allows SSH from the whole internet",
+      "result": "fail",
+      "statement": "1 security-group rule(s) allow SSH from 0.0.0.0/0 or ::/0.",
+      "evaluated_at": "2026-12-09T15:35:22Z",
+      "observation": {
+        "openings": [
+          {
+            "group_id": "sg-e8d7421db278bb1c6",
+            "group_name": "default",
+            "protocol": "tcp",
+            "from_port": 22,
+            "to_port": 22
+          }
+        ]
+      },
+      "observation_sha256": "9abd1aebccd42eacfdbd8a348366d61787b5e402200105e8b080c0d64191be8e",
+      "mapping": {
+        "act843": [
+          "ACT843-S28"
+        ],
+        "iso27001_2022": [
+          "A.8.20",
+          "A.5.15"
+        ],
+        "soc2_2017_tsc": [
+          "CC6.6"
+        ],
+        "related_policy_controls": [
+          "YYC-ACP-001-S4"
+        ]
+      }
+    },
+    {
+      "check_id": "aws.ec2.ebs_encryption_by_default",
+      "title": "EBS encryption by default is enabled",
+      "result": "fail",
+      "statement": "EBS encryption by default is not enabled in this region.",
+      "evaluated_at": "2026-12-09T15:35:22Z",
+      "observation": {
+        "EbsEncryptionByDefault": false,
+        "region_scope": "client region only"
+      },
+      "observation_sha256": "afcb3460b8116286f10788b38f3a49615f8302f76a507bf299f1d052a789f859",
+      "mapping": {
+        "act843": [
+          "ACT843-S28"
+        ],
+        "iso27001_2022": [
+          "A.8.24"
+        ],
+        "soc2_2017_tsc": [
+          "CC6.1",
+          "C1.1"
+        ],
+        "related_policy_controls": []
+      }
+    },
+    {
+      "check_id": "github.branch.protection",
+      "title": "Default branch protection blocks force-pushes and deletion",
+      "result": "fail",
+      "statement": "sikastack/billing has no branch protection on main.",
+      "evaluated_at": "2026-12-09T15:35:22Z",
+      "observation": {
+        "repository": "sikastack/billing",
+        "branch": "main",
+        "protection_present": false
+      },
+      "observation_sha256": "eafe40af8af6017629c94ea25f7e83c09d569fa5fe3cb64f3ece165c286e0c78",
+      "mapping": {
+        "act843": [
+          "ACT843-S28"
+        ],
+        "iso27001_2022": [
+          "A.8.4",
+          "A.8.32"
+        ],
+        "soc2_2017_tsc": [
+          "CC8.1"
+        ],
+        "related_policy_controls": [
+          "YYC-FIN-002-S8"
+        ]
+      }
+    },
+    {
+      "check_id": "github.branch.required_reviews",
+      "title": "Default branch requires a pull-request review",
+      "result": "fail",
+      "statement": "main does not require at least 1 approving review.",
+      "evaluated_at": "2026-12-09T15:35:22Z",
+      "observation": {
+        "repository": "sikastack/billing",
+        "branch": "main",
+        "required_approving_review_count": 0,
+        "minimum": 1
+      },
+      "observation_sha256": "af0e6055d185a79141e93fc545c9107dcb5c228c563bf4acdf0e6942f4df91e7",
+      "mapping": {
+        "act843": [
+          "ACT843-S28"
+        ],
+        "iso27001_2022": [
+          "A.8.4",
+          "A.8.32",
+          "A.5.3"
+        ],
+        "soc2_2017_tsc": [
+          "CC8.1"
+        ],
+        "related_policy_controls": [
+          "YYC-FIN-002-S4",
+          "YYC-FIN-002-S8"
+        ]
+      }
+    }
+  ],
+  "bundle_sha256": "ec0a30c3ad08defdbdfc7cac702d3584b7d5d1d54cbd3d8bceb20abc405d7e58"
+}

@@ -2,4 +2,4 @@
 
 Authentication, MFA, passwords, least privilege, RBAC, ABAC, and OAuth 2.0.
 
-Project in progress – will be added.
+No deliverable from this week is in the repository. The access-control policy for the YesYouCan audit simulation is [Project 6](../yes-you-can-cybersecure/project-6-practical-it-audit/).

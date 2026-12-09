@@ -1,0 +1,10 @@
+line-length = 120
+target-version = "py312"
+src = ["compliance-as-code", "framework-crosswalk", "tests"]
+
+[lint]
+select = ["E", "F", "I"]
+ignore = []
+
+[lint.per-file-ignores]
+"tests/test_crosswalk.py" = ["E402"]
