@@ -34,7 +34,7 @@ From the assignment, dated 16 November 2026:
 - The ECB exercise uses the local oracle and `--secret SECRETS`. The result I expect is `secret_length=7`, `recovered=b'SECRETS'`, and `match=True`.
 - Six pytest tests cover the Caesar scoring and the ECB recovery.
 
-The trainee guide still tells the reader to `cd week-07-cryptography/assignment-01-crypto-fundamentals`. In this repository the folder is `Project-06-Cryptography/assignment-01-crypto-fundamentals`. I have not regenerated that guide. Screenshot lines in it stay empty until I paste a terminal capture.
+The trainee guide uses `cd Project-06-Cryptography/assignment-01-crypto-fundamentals`. Its evidence lines are blank on purpose: the guide says to leave them blank rather than invent a screenshot.
 
 ## Recommendations
 
@@ -42,11 +42,11 @@ I keep two limits on this work. I do not paste a published AES key into the exer
 
 ## Challenges and Limitations
 
-Questions 1 and 3 are screenshots. I cannot summarise what those images show from the extracted text, so I leave them undescribed. The trainee guide still has the old folder path. I treat the current path as the one that works, and I do not pretend I regenerated the guide.
+Questions 1 and 3 are screenshots. I cannot summarise what those images show from the extracted text, so I leave them undescribed.
 
 ## Lessons Learned
 
-This exercise helped me understand that sending the key with the ciphertext defeats the encryption, which is the point of the staff-auditor scenario. On the programming side, a local oracle is enough to show the ECB byte-at-a-time pattern. Aiming that script at someone else’s host would be a different act, and I do not do it here.
+Sending the key with the ciphertext defeats the encryption. That is the point of the staff-auditor scenario. The ECB script shows the byte-at-a-time pattern against its own local oracle. It is not aimed at a host.
 
 ## Files
 

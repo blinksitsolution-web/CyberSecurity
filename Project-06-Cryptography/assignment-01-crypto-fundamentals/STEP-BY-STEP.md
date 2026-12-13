@@ -6,7 +6,7 @@ title: "Lab 07b — Cryptography assignment"
 # Lab 07b — Cryptography assignment
 
 **Course:** Maxim Nyansa Cybersecurity Bootcamp, Ghana  
-**Trainee:** I completed this assignment in Aiyinasi, Ghana.  
+**Trainee:** James Ackah-Blay, Ghana.  
 **Assignment date:** 16 November 2026  
 **Week:** 7 — Cryptography and secure communications  
 **Estimated time:** 4 hours  

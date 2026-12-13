@@ -47,7 +47,7 @@ We could score what CIS-CAT marked FAIL. We could not read the configured value,
 
 ## Lessons Learned
 
-This exercise helped our group see that a benchmark fail is not yet a risk statement. Likelihood, impact, and a treatment window turn the fail into something a manager can schedule. Leaving the Assessor column as Group 4 is the honest record when the sheet does not split the work.
+A benchmark fail is not yet a risk statement. Likelihood, impact, and a treatment window turn the fail into something a manager can schedule. The Assessor column stays Group 4 because the sheet does not split the work.
 
 ## Files
 

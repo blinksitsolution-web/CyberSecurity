@@ -14,7 +14,7 @@ Show what I would put in front of a buyer who wants comfort on security and on A
 
 ## Approach
 
-I wrote the company facts down as assumptions so the pack has a subject. I rehearsed the fifteen checks once, on 9 December 2026, against moto. The memo, the gap table, and the test plan all use that rehearsal and say it is not a customer result. Framework labels come from the [crosswalk](../Project-09-Control-Crosswalk/).
+I wrote the company facts down as assumptions so the pack has a subject. I rehearsed the fifteen checks once, on 9 December 2026. The AWS checks were tested against mocked AWS resources; a live sandbox run is planned. The memo, the gap table, and the test plan all use that rehearsal and say it is not a customer result. Framework labels come from the [crosswalk](../Project-09-Control-Crosswalk/).
 
 The memo is addressed to the fictional directors. “You” in that memo is the company. Where I refer to myself, I use “I”.
 
@@ -52,7 +52,7 @@ There is no customer account. The 14 failures are the simulator. Every evidence 
 
 ## Lessons Learned
 
-This exercise helped me keep an assumption, a rehearsal, and an opinion in different sentences. I can tell a fictional board what I would close first. I cannot sign that as an audit opinion.
+An assumption, a rehearsal, and an opinion stay in different sentences. The memo tells a fictional board what I would close first. It is not an audit opinion.
 
 ## Files
 

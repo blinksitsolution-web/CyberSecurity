@@ -4,7 +4,7 @@ Portfolio project 06, programming assignment. Original course label: Maxim Nyans
 
 ## Overview
 
-My assignment recovers a Caesar ciphertext and demonstrates an ECB byte-at-a-time attack against a local oracle. The guide names me as the trainee and records Aiyinasi. The guide is dated 16 November 2026.
+My assignment recovers a Caesar ciphertext and demonstrates an ECB byte-at-a-time attack against a local oracle. The guide names James Ackah-Blay, Ghana, as the trainee. The guide is dated 16 November 2026.
 
 The work is a study exercise. It is not a claim that a live system was broken.
 
@@ -28,7 +28,7 @@ python3 -m pytest
 - The ECB command `--secret SECRETS` is expected to report `secret_length=7`, `recovered=b'SECRETS'`, and `match=True`.
 - Six tests pass on that behaviour.
 
-The trainee guide still says `cd week-07-cryptography/assignment-01-crypto-fundamentals`. The path in this repository is `Project-06-Cryptography/assignment-01-crypto-fundamentals`. I have not regenerated that guide. Its screenshot lines are blank until I paste a terminal capture.
+The trainee guide uses `cd Project-06-Cryptography/assignment-01-crypto-fundamentals`. Its evidence lines are blank on purpose: the guide says to leave them blank rather than invent a screenshot.
 
 ## Recommendations
 
@@ -36,7 +36,7 @@ I do not paste a published AES key into the exercise, and I do not point the ECB
 
 ## Challenges and Limitations
 
-The guide’s `cd` path is stale. I run the tests from the current folder instead. Blank screenshot lines mean I have not attached my own terminal capture yet.
+The evidence lines in the guide are blank on purpose. I do not fill them with output I have not captured.
 
 ## Lessons Learned
 
@@ -47,7 +47,7 @@ Shift 4 winning by 47.51 against a next-best score of 12.04 is why a scored brut
 - [ANSWERS.md](ANSWERS.md) — worked answers, the Caesar score table, and the expected ECB result.
 - [ASSIGNMENT.md](ASSIGNMENT.md) — the question text for the assignment.
 - [STEP-BY-STEP.md](STEP-BY-STEP.md) — the command sequence for the local exercises.
-- [LAB-07b-crypto-assignment.pdf](LAB-07b-crypto-assignment.pdf) — five-page trainee guide dated 16 November 2026. The `cd` path inside it is the old folder name.
+- [LAB-07b-crypto-assignment.pdf](LAB-07b-crypto-assignment.pdf) — five-page trainee guide dated 16 November 2026. The `cd` path matches this folder. Evidence lines are left blank.
 - [caesar.py](caesar.py) — scores the 25 Caesar shifts.
 - [ecb_byte_at_a_time.py](ecb_byte_at_a_time.py) — ECB recovery against the local oracle.
 - [test_caesar.py](test_caesar.py) and [test_ecb_byte_at_a_time.py](test_ecb_byte_at_a_time.py) — the six tests.
