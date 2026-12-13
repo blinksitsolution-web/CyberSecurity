@@ -10,7 +10,7 @@
 
 Directors,
 
-You asked what to put in front of a buyer who wants comfort on security and on Ghana's Data Protection Act, 2012 (Act 843), before any formal audit. This note answers from the scenario recorded for this exercise. I have not seen your systems. The technical list below comes from a synthetic account built to match that scenario, not from your AWS account. There is no such account, because the company is fictional.
+You asked what to put in front of a buyer who wants comfort on security and on Ghana's Data Protection Act, 2012 (Act 843), before any formal audit. This note answers from the scenario recorded for this exercise. I have not seen your systems. The technical list below comes from a synthetic account built to match that scenario, not from your AWS account. The AWS checks were tested against mocked AWS resources; a live sandbox run is planned. There is no such account, because the company is fictional.
 
 ## Do not claim a certification you do not have
 

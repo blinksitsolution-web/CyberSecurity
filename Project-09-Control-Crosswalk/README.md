@@ -53,7 +53,7 @@ I read one public text of the Act and a Commission PDF for sections 17 and 28 to
 
 ## Lessons Learned
 
-This exercise helped me understand why a commentary’s section numbering has to lose to the Act text. The eight principles sit together in section 17. They are not sections 17 to 24. Section 23 is purpose awareness. Section 28 is security. I keep that distinction in the map so a later check does not cite the wrong duty.
+The eight principles sit together in section 17. They are not sections 17 to 24. Section 23 is purpose awareness. Section 28 is security. The map keeps that distinction so a later check does not cite the wrong duty.
 
 ## Files
 

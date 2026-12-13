@@ -25,7 +25,7 @@ Sampling is not specified here because no population was produced. A later worki
 
 ## Part B — SikaStack automated checks (rehearsed on synthetic data)
 
-Fictional company. The procedure is the same shape: design is the pass rule in the YAML; operating effectiveness would be the check result across the period, with the JSON hashed. The rehearsal ran once, on a simulator, on 9 December 2026. One run is not a period.
+Fictional company. The procedure is the same shape: design is the pass rule in the YAML; operating effectiveness would be the check result across the period, with the JSON hashed. The rehearsal ran once, on 9 December 2026, against mocked AWS resources; a live sandbox run is planned. One run is not a period.
 
 | Check | Design (the pass rule) | Rehearsal result | What an operating-effectiveness test would still need | Conclusion on SikaStack |
 | --- | --- | --- | --- | --- |

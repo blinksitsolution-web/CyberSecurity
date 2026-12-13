@@ -1,6 +1,6 @@
 # Gap assessment — SikaStack Ltd (fictional)
 
-Training scenario. Every "current state" cell is an assumption or a result from the synthetic rehearsal. It is not an observation of a customer.
+Training scenario. Every "current state" cell is an assumption or a result from the synthetic rehearsal. The AWS checks were tested against mocked AWS resources; a live sandbox run is planned. It is not an observation of a customer.
 
 The buyer conversation assumed here is a first security review, not a SOC 2 examination and not an ISO certification audit.
 

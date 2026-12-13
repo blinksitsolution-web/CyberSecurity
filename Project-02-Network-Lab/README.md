@@ -69,7 +69,7 @@ The health-check script is read-only. It writes interface, ARP, route, DNS, list
 
 ## Recommendations
 
-I would keep two checks in front of any later reader of this lab: the warehouse page still loads, and a ping from Warehouse into Admin is blocked. I would also keep the six-step fault log with the actual faults filled in. Those files are not in this folder yet.
+The two checks worth keeping in front of a later reader are that the warehouse page still loads, and that a ping from Warehouse into Admin is blocked. The six-step fault log, with the actual faults filled in, is not in this folder.
 
 ## Challenges and Limitations
 
@@ -77,7 +77,7 @@ Without the Packet Tracer file, the capture, and the health-check report, I can 
 
 ## Lessons Learned
 
-This exercise helped me understand the difference between a plan and evidence. The `/26` plan, the DHCP exclusions, and `WH_IN` are the work. A screenshot of `show access-lists`, or a ping that fails into Admin, is what would let someone else rely on it.
+The `/26` plan, the DHCP exclusions, and `WH_IN` are the design. A screenshot of `show access-lists`, or a ping that fails into Admin, is what would let someone else rely on it. Those files are not in this folder.
 
 A display filter and a capture filter are not the same tool. One chooses rows after the capture. The other decides what is recorded.
 

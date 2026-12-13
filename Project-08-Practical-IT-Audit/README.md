@@ -60,7 +60,7 @@ I can show that the draft text covers the brief’s topic list. I cannot show th
 
 ## Lessons Learned
 
-This exercise helped me understand why a policy at version 0.9 with “Approve / revise” still on the annex is not an audit criterion. Coverage of a topic is not the same as an effective date.
+A policy at version 0.9 with “Approve / revise” still on the annex is not an audit criterion. Coverage of a topic is not the same as an effective date.
 
 ## Files
 
